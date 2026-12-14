@@ -1,0 +1,13 @@
+{
+  "title": "Open TESS search for distant solar-system objects: coverage, candidates and null results",
+  "upload_type": "dataset",
+  "creators": [
+    {"name": "Walton, Craig", "orcid": "0000-0003-2659-644X"}
+  ],
+  "description": "A shift-and-stack search of public TESS full-frame images for trans-Neptunian and more distant solar-system objects, published with its null results. Includes every TESScut tile searched (footprint, epoch, cadence, rate ranges, distance reach), every candidate at S/N >= 7 with its outcome, the time-reversed control statistics for every tile, and the code. The pipeline was validated by blindly recovering the dwarf-planet candidate TESS TNO-2 (Han et al. 2026b) and its orbit with Pan-STARRS1 archival data. Code MIT; data products CC BY 4.0. The pipeline was written with Claude (Anthropic).",
+  "license": "cc-by-4.0",
+  "keywords": ["trans-Neptunian objects", "Kuiper belt", "TESS", "shift-and-stack", "digital tracking", "null results", "survey coverage", "outer solar system"],
+  "related_identifiers": [
+    {"identifier": "arXiv:2611.18452", "relation": "references", "scheme": "arxiv"}
+  ]
+}

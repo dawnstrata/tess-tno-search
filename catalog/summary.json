@@ -1,0 +1,61 @@
+{
+ "generated": "2026-12-14 03:02 UTC",
+ "n_tiles": 133,
+ "n_field_tiles": 78,
+ "n_followup_tiles": 55,
+ "sectors": [
+  3,
+  4,
+  30,
+  31,
+  42,
+  43,
+  44,
+  45,
+  46,
+  70
+ ],
+ "area_deg2_approx": 43.45,
+ "n_candidates": 132,
+ "candidates_by_final_status": {
+  "unpredictable": 15,
+  "implausible": 74,
+  "no_link": 23,
+  "known": 9,
+  "followup": 6,
+  "dropped": 5
+ },
+ "n_links": 1,
+ "n_confirmed_new_objects": 0,
+ "thresholds": {
+  "candidate_sn": 7.0,
+  "stored_detection_sn": 5.5,
+  "min_plausible_states": 20,
+  "two_sector_link_chi2": 4.0,
+  "three_sector_chi2": 12.6,
+  "known_match_arcsec": 60,
+  "known_match_vmax": 22.5
+ },
+ "rate_grid_px_day": {
+  "slow": [
+   0.15,
+   1.0
+  ],
+  "fast": [
+   1.0,
+   6.0
+  ]
+ },
+ "pixel_arcsec": 21.0,
+ "time_binning_hours": 3,
+ "depth_note": "Depth was measured by injection-recovery in the validation pilot only: 50% recovery at V=21.33 (S/N>=7 plus segment test) in a Sector 19 field at b~+3 deg. Per-tile depth is not yet measured.",
+ "status_meaning": {
+  "implausible": "fewer than 20 of 40000 sampled (distance, radial velocity) states give a bound orbit with q>15 au, e<0.9, i<=60 deg",
+  "unpredictable": "plausible orbits exist, but no released TESS sector within ~3 yr lets <=3 tiles cover >=50% of the predicted positions",
+  "known": "matches a known solar-system object (SkyBoT, V<22.5, within 60 arcsec at the tile epoch)",
+  "followup": "follow-up tiles planned, not yet searched",
+  "no_link": "follow-up tiles searched; no detection there links to it (two-sector Lambert fit chi2<4)",
+  "linked": "linked to a detection in another sector; see links.csv for the third-sector / Pan-STARRS1 outcome",
+  "dropped": "removed from the follow-up queue by hand; reason in the notes column"
+ }
+}

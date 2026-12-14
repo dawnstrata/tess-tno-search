@@ -1,0 +1,9 @@
+tno2: 60 samples, 39 nights; 4-component model residual max 1.44"
+7760 candidates, 4130 within 4 sigma of the prior
+top greedy chains by number of distinct nights: [10, 8, 7, 7, 7, 7, 7, 6, 6, 6, 6, 6, 6, 6, 6]
+  cluster -> 10 detections on 10 nights within 0.7" (rms 0.20"), chi2_TESS 8.3  a 62.61 e 0.451 i 16.40 q 34.40
+  cluster -> 3 detections on 3 nights within 0.7" (rms 0.42"), chi2_TESS 23.5  a 56.82 e 0.247 i 16.43 q 42.81
+  cluster -> 4 detections on 4 nights within 0.7" (rms 0.40"), chi2_TESS 22.3  a 57.04 e 0.217 i 16.35 q 44.67
+  cluster -> 3 detections on 3 nights within 0.7" (rms 0.15"), chi2_TESS 16.2  a 78.60 e 0.614 i 16.45 q 30.38
+  cluster -> 0 detections on 0 nights within 0.7" (rms nan"), chi2_TESS 34.0  a 54.61 e 0.194 i 16.33 q 44.01
+  cluster -> 1 detections on 1 nights within 0.7" (rms 0.62"), chi2_TESS 23.1  a 56.82 e 0.216 i 16.35 q 44.57

@@ -1,0 +1,4 @@
+results/s19_tno2field_gaiaK.json search: tile norm 1.322 (rebuilt 1.323); local/tile median 1.021, range 0.92-1.08
+results/s19_tno2field_gaiaK.json control: tile norm 1.340 (rebuilt 1.339); local/tile median 1.047, range 0.97-1.09
+results/s45_vs2_gaiaM.json search: tile norm 1.242 (rebuilt 1.242); local/tile median 1.008, range 0.94-1.06
+results/s45_vs2_gaiaM.json control: tile norm 1.190 (rebuilt 1.192); local/tile median 1.018, range 0.95-1.05

@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use these search results or this code, please cite it as below."
+title: "Open TESS search for distant solar-system objects: coverage, candidates and null results"
+type: dataset
+authors:
+  - family-names: Walton
+    given-names: Craig
+    orcid: "https://orcid.org/0000-0003-2659-644X"
+version: "0.1.0"
+date-released: "2026-12-14"
+license: [MIT, CC-BY-4.0]
+repository-code: "https://github.com/dawnstrata/tess-tno-search"
+abstract: >-
+  A shift-and-stack search of public TESS full-frame images for trans-Neptunian and more distant
+  solar-system objects. The repository records every TESScut tile searched (footprint, epoch,
+  cadence, rate ranges, distance reach), every candidate at S/N >= 7 with its outcome
+  (implausible orbit, known object, follow-up without a link, failed third-sector test), the
+  time-reversed control statistics for every tile, and the code. The pipeline was validated by blindly
+  recovering the dwarf-planet candidate TESS TNO-2 and its orbit with Pan-STARRS1 archival data.
+keywords:
+  - trans-Neptunian objects
+  - Kuiper belt
+  - TESS
+  - shift-and-stack
+  - digital tracking
+  - null results
+  - survey coverage
+  - outer solar system
+  - Planet Nine
+references:
+  - type: article
+    title: "TESS TNO-2 (Han et al. 2026b)"
+    identifiers:
+      - type: other
+        value: "arXiv:2611.18452"

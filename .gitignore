@@ -1,0 +1,23 @@
+# environment
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# raw or re-downloadable data (TESScut cutouts, binned cubes, Gaia caches, pickles)
+data/
+refs/gaia/
+results/*.npz
+results/*.pkl
+results/pre_localsn/
+*.pkl
+*.npy
+
+# third-party material that is not ours to redistribute (Han et al. 2026b paper and page renders)
+refs/*.pdf
+refs/*.png
+refs/han2026b.txt
+
+# local machine only
+results/daily_prompt.err
+results/scan_daily.log

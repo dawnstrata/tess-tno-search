@@ -1,0 +1,108 @@
+10:34:56 tile s044_43_2021_1903 (followup of C0106) ra 129.208 dec +18.362
+  streamed 630 MB in 26 s: 3278 cadences, 3261 good -> 183 bins
+10:36:56   630 MB in 26 s, search 95 s; passing dets (search/control) fast 0/0, slow 0/0
+10:36:56 tile s044_43_2021_1864 (followup of C0106) ra 129.441 dec +18.301
+  streamed 630 MB in 26 s: 3278 cadences, 3261 good -> 183 bins
+10:38:59   630 MB in 26 s, search 97 s; passing dets (search/control) fast 0/0, slow 0/0
+10:38:59 tile s046_11_2011_852 (followup of C0106) ra 129.261 dec +18.314
+  streamed 712 MB in 68 s: 3707 cadences, 3320 good -> 190 bins
+10:41:43   712 MB in 68 s, search 96 s; passing dets (search/control) fast 1/1, slow 0/0
+10:41:43 tile s046_11_2011_910 (followup of C0106) ra 128.919 dec +18.392
+  streamed 712 MB in 31 s: 3707 cadences, 3320 good -> 190 bins
+10:43:44   712 MB in 31 s, search 90 s; passing dets (search/control) fast 5/0, slow 0/0
+10:43:44 candidate C0106: 0 links of 6 pairs; control 0 of 1
+10:43:44 tile s044_43_2005_1874 (followup of C0107) ra 129.360 dec +18.228
+  streamed 630 MB in 27 s: 3278 cadences, 3261 good -> 183 bins
+10:45:43   630 MB in 26 s, search 92 s; passing dets (search/control) fast 0/0, slow 0/0
+10:45:43 tile s044_43_2006_1842 (followup of C0107) ra 129.548 dec +18.184
+  streamed 630 MB in 78 s: 3278 cadences, 3261 good -> 183 bins
+10:48:32   630 MB in 78 s, search 91 s; passing dets (search/control) fast 0/0, slow 0/0
+10:48:32 tile s046_11_2013_879 (followup of C0107) ra 129.107 dec +18.363
+  streamed 712 MB in 28 s: 3707 cadences, 3320 good -> 190 bins
+10:50:35   712 MB in 28 s, search 95 s; passing dets (search/control) fast 0/0, slow 0/0
+10:50:35 tile s046_11_2012_839 (followup of C0107) ra 129.340 dec +18.300
+  streamed 712 MB in 28 s: 3707 cadences, 3320 good -> 190 bins
+10:52:43   712 MB in 28 s, search 100 s; passing dets (search/control) fast 0/4, slow 0/0
+10:52:43 candidate C0107: 0 links of 0 pairs; control 0 of 4
+10:52:43 tile s044_43_2032_1891 (followup of C0108) ra 129.302 dec +18.405
+  streamed 630 MB in 25 s: 3278 cadences, 3261 good -> 183 bins
+10:54:53   630 MB in 25 s, search 105 s; passing dets (search/control) fast 0/0, slow 0/0
+10:54:53 tile s044_43_2031_1937 (followup of C0108) ra 129.022 dec +18.468
+  streamed 630 MB in 26 s: 3278 cadences, 3261 good -> 183 bins
+10:57:09   630 MB in 26 s, search 109 s; passing dets (search/control) fast 0/0, slow 0/0
+10:57:09 tile s046_11_2032_874 (followup of C0108) ra 129.165 dec +18.461
+  streamed 712 MB in 30 s: 3707 cadences, 3320 good -> 190 bins
+10:59:20   712 MB in 30 s, search 101 s; passing dets (search/control) fast 1/0, slow 0/0
+10:59:20 tile s046_11_2032_938 (followup of C0108) ra 128.787 dec +18.550
+  streamed 712 MB in 30 s: 3707 cadences, 3320 good -> 190 bins
+11:01:34   712 MB in 30 s, search 104 s; passing dets (search/control) fast 6/2, slow 0/0
+11:01:35 candidate C0108: 0 links of 7 pairs; control 0 of 2
+11:01:35 tile s044_43_2032_1930 (followup of C0109) ra 129.064 dec +18.466
+  streamed 630 MB in 25 s: 3278 cadences, 3261 good -> 183 bins
+11:03:47   630 MB in 25 s, search 107 s; passing dets (search/control) fast 0/0, slow 0/0
+11:03:47 tile s044_43_2032_1890 (followup of C0109) ra 129.308 dec +18.404
+  streamed 630 MB in 28 s: 3278 cadences, 3261 good -> 183 bins
+11:06:21   630 MB in 28 s, search 125 s; passing dets (search/control) fast 0/0, slow 0/0
+11:06:21 tile s045_32_107_1293 (field 10283) ra 137.463 dec +16.336
+  streamed 663 MB in 28 s: 3450 cadences, 3191 good -> 179 bins
+11:08:24   663 MB in 28 s, search 95 s; passing dets (search/control) fast 7/9, slow 1/3
+11:08:24 tile s045_32_107_1464 (field 10284) ra 138.458 dec +16.041
+  streamed 663 MB in 27 s: 3450 cadences, 3191 good -> 179 bins
+11:10:26   663 MB in 27 s, search 95 s; passing dets (search/control) fast 16/16, slow 12/9
+11:10:26 tile s045_32_107_1635 (field 10285) ra 139.450 dec +15.741
+  streamed 663 MB in 27 s: 3450 cadences, 3191 good -> 179 bins
+11:12:01   663 MB in 27 s, search 68 s; passing dets (search/control) fast 7/9, slow 6/10
+11:12:01 tile s045_32_107_1806 (field 10286) ra 140.439 dec +15.436
+  streamed 663 MB in 29 s: 3450 cadences, 3191 good -> 179 bins
+11:13:56   663 MB in 29 s, search 86 s; passing dets (search/control) fast 15/19, slow 1/2
+11:13:56   candidate C0121 S/N 9.3 fast v=(+0.12,-4.52) D None -> 0 follow-up tiles (implausible)
+11:13:56   candidate C0122 S/N 8.0 fast v=(+0.08,-3.92) D None -> 0 follow-up tiles (implausible)
+11:13:56   candidate C0123 S/N 7.1 fast v=(-0.08,-2.80) D None -> 0 follow-up tiles (implausible)
+11:13:56   candidate C0124 S/N 7.0 slow v=(+0.40,-0.72) D None -> 0 follow-up tiles (implausible)
+11:13:56 tile s045_33_2027_144 (field 10299) ra 153.044 dec +11.119
+  streamed 663 MB in 29 s: 3450 cadences, 3191 good -> 179 bins
+11:15:28   663 MB in 29 s, search 63 s; passing dets (search/control) fast 1/3, slow 2/0
+11:15:28 tile s042_21_1862_1658 (field 9793) ra 4.990 dec +1.071
+  streamed 679 MB in 26 s: 3534 cadences, 2575 good -> 147 bins
+11:16:58   679 MB in 26 s, search 64 s; passing dets (search/control) fast 21/12, slow 4/6
+11:16:58 tile s042_21_1862_1487 (field 9794) ra 5.909 dec +1.467
+  streamed 679 MB in 28 s: 3534 cadences, 2575 good -> 147 bins
+11:18:57   679 MB in 28 s, search 91 s; passing dets (search/control) fast 12/27, slow 8/4
+WARNING: NoResultsWarning: No objects were found with the query constraints. [astroquery.imcce.core]
+11:19:38   candidate C0125 S/N 7.0 fast v=(+0.80,+3.80) D [30.982266567657017, 35.41456572749218] -> 1 follow-up tiles (followup)
+11:19:38 tile s042_21_1861_1315 (field 9795) ra 6.828 dec +1.862
+  streamed 679 MB in 29 s: 3534 cadences, 2575 good -> 147 bins
+11:21:21   679 MB in 29 s, search 74 s; passing dets (search/control) fast 10/13, slow 2/3
+WARNING: NoResultsWarning: No objects were found with the query constraints. [astroquery.imcce.core]
+11:21:39   candidate C0126 S/N 7.1 fast v=(+0.08,+1.16) D [105.81106013741196, 130.42528544636752] -> 1 follow-up tiles (followup)
+11:21:39 tile s042_21_1861_1143 (field 9796) ra 7.747 dec +2.257
+  streamed 679 MB in 27 s: 3534 cadences, 2575 good -> 147 bins
+11:23:13   679 MB in 27 s, search 67 s; passing dets (search/control) fast 6/10, slow 5/2
+11:23:13 tile s042_21_1860_970 (field 9797) ra 8.667 dec +2.651
+  streamed 679 MB in 30 s: 3534 cadences, 2575 good -> 147 bins
+11:24:41   679 MB in 30 s, search 59 s; passing dets (search/control) fast 17/10, slow 2/1
+11:24:41 tile s042_21_1859_795 (field 9798) ra 9.588 dec +3.043
+  streamed 679 MB in 29 s: 3534 cadences, 2575 good -> 147 bins
+11:26:24   679 MB in 29 s, search 74 s; passing dets (search/control) fast 11/0, slow 0/0
+11:26:24   candidate C0127 S/N 7.8 fast v=(-1.08,+3.36) D None -> 0 follow-up tiles (implausible)
+11:26:24   candidate C0128 S/N 7.5 fast v=(+0.60,+1.92) D None -> 0 follow-up tiles (implausible)
+11:26:24   candidate C0129 S/N 7.4 fast v=(+0.84,+1.28) D None -> 0 follow-up tiles (implausible)
+11:26:24 tile s042_21_1858_619 (field 9799) ra 10.509 dec +3.435
+  streamed 679 MB in 27 s: 3534 cadences, 2575 good -> 147 bins
+11:28:13   679 MB in 28 s, search 82 s; passing dets (search/control) fast 0/0, slow 0/0
+11:28:13 tile s042_21_1858_441 (field 9800) ra 11.432 dec +3.826
+  streamed 679 MB in 27 s: 3534 cadences, 2575 good -> 147 bins
+11:29:58   679 MB in 27 s, search 78 s; passing dets (search/control) fast 1/1, slow 1/0
+11:29:58   candidate C0130 S/N 10.8 slow v=(-0.12,+0.24) D None -> 0 follow-up tiles (implausible)
+11:29:58 tile s042_21_1856_261 (field 9801) ra 12.355 dec +4.215
+  streamed 679 MB in 55 s: 3534 cadences, 2575 good -> 147 bins
+11:32:14   679 MB in 54 s, search 81 s; passing dets (search/control) fast 0/0, slow 0/0
+11:32:14 tile s042_21_1855_80 (field 9802) ra 13.279 dec +4.603
+  streamed 679 MB in 39 s: 3534 cadences, 2575 good -> 147 bins
+11:34:09   679 MB in 39 s, search 76 s; passing dets (search/control) fast 3/30, slow 1/1
+11:34:09 tile s042_32_283_105 (field 9803) ra 14.204 dec +4.989
+  streamed 679 MB in 32 s: 3534 cadences, 2874 good -> 166 bins
+11:36:08   679 MB in 32 s, search 87 s; passing dets (search/control) fast 10/9, slow 4/0
+11:36:08   candidate C0131 S/N 9.8 fast v=(+1.76,-3.08) D None -> 0 follow-up tiles (implausible)
+11:36:08   candidate C0132 S/N 7.4 fast v=(-0.76,-3.08) D None -> 0 follow-up tiles (implausible)
+11:36:08 report: scan/reports/2026-12-13.md

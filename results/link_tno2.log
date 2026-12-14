@@ -1,0 +1,32 @@
+  s = np.sqrt(-z[n]); S[n] = (np.sinh(s) - s) / s ** 3; C[n] = (np.cosh(s) - 1) / (-z[n])
+  s = np.sqrt(-z[n]); S[n] = (np.sinh(s) - s) / s ** 3; C[n] = (np.cosh(s) - 1) / (-z[n])
+  dX = F / dF; X -= dX
+  s = np.sqrt(-z[n]); S[n] = (np.sinh(s) - s) / s ** 3; C[n] = (np.cosh(s) - 1) / (-z[n])
+  s = np.sqrt(-z[n]); S[n] = (np.sinh(s) - s) / s ** 3; C[n] = (np.cosh(s) - 1) / (-z[n])
+  F = R0 * vr0 / sm * X * X * C + (1 - alpha * R0) * X ** 3 * S + R0 * X - sm * dt
+  F = R0 * vr0 / sm * X * X * C + (1 - alpha * R0) * X ** 3 * S + R0 * X - sm * dt
+  dF = R0 * vr0 / sm * X * (1 - alpha * X * X * S) + (1 - alpha * R0) * X * X * C + R0
+  sqnorm = x.dot(x)
+  s = np.sqrt(-z[n]); S[n] = (np.sinh(s) - s) / s ** 3; C[n] = (np.cosh(s) - 1) / (-z[n])
+  F = R0 * vr0 / sm * X * X * C + (1 - alpha * R0) * X ** 3 * S + R0 * X - sm * dt
+tiles: [('tno2_s19_261_1739', 'search', 11), ('tno2_s19_261_1739', 'control', 9), ('tno2_s19_261_1819', 'search', 13), ('tno2_s19_261_1819', 'control', 5), ('tno2_s19_381_1739', 'search', 7), ('tno2_s19_381_1739', 'control', 4), ('tno2_s19_381_1819', 'search', 15), ('tno2_s19_381_1819', 'control', 14), ('tno2_s19_789_1704', 'search', 14), ('tno2_s19_789_1704', 'control', 24), ('tno2_s19_789_1784', 'search', 4), ('tno2_s19_789_1784', 'control', 6), ('tno2_s19_909_1704', 'search', 8), ('tno2_s19_909_1704', 'control', 9), ('tno2_s19_909_1784', 'search', 4), ('tno2_s19_909_1784', 'control', 1), ('tno2_s59', 'search', 11), ('tno2_s59', 'control', 9), ('tno2_s73', 'search', 18), ('tno2_s73', 'control', 14)]
+3098 pairs in 80 s
+search x search: 911 pairs, 3 links
+with a control : 2187 pairs, 0 links -> chance rate 0.00e+00 per pair, expected among search pairs 0.00
+sea S19 tno2_s19_381_1739#0 S/N 7.9  <->  sea S59 tno2_s59#0 S/N 8.2   chi2 3.28  D 56.9/55.7 au  a 62.2 e 0.45 i 16.4
+sea S59 tno2_s59#0 S/N 8.2  <->  sea S73 tno2_s73#1 S/N 7.4   chi2 3.39  D 55.8/55.2 au  a 78.2 e 0.60 i 16.3
+sea S19 tno2_s19_381_1739#0 S/N 7.9  <->  sea S73 tno2_s73#1 S/N 7.4   chi2 3.46  D 56.9/55.2 au  a 65.0 e 0.48 i 16.4
+198 three-sector chains tried; accepted (chi2 < 12.6, 6 dof) marked *:
+  * ('tno2_s19_381_1739', 'search', 0) -> ('tno2_s59', 'search', 0) -> ('tno2_s73', 'search', 1)  S/N [7.9 8.2 7.4]  chi2 8.79  a 63.1 e 0.46 i 16.4 q 34.4  dposB [0.08 0.78]
+    ('tno2_s19_381_1739', 'search', 4) -> ('tno2_s59', 'search', 0) -> ('tno2_s73', 'search', 1)  S/N [5.7 8.2 7.4]  chi2 58.45  a 62.0 e 0.45 i 16.5 q 34.2  dposB [0.18 1.3 ]
+    ('tno2_s19_381_1739', 'search', 0) -> ('tno2_s59', 'search', 0) -> ('tno2_s73', 'search', 7)  S/N [7.9 8.2 6.2]  chi2 73.73  a 61.7 e 0.43 i 16.3 q 34.9  dposB [0.15 1.5 ]
+    ('tno2_s19_381_1739', 'search', 0) -> ('tno2_s59', 'search', 0) -> ('tno2_s73', 'search', 16)  S/N [7.9 8.2 5.6]  chi2 95.14  a 73.1 e 0.47 i 16.4 q 38.8  dposB [0.16 0.05]
+    ('tno2_s19_381_1739', 'search', 0) -> ('tno2_s59', 'search', 10) -> ('tno2_s73', 'search', 1)  S/N [7.9 5.5 7.4]  chi2 109.06  a 65.0 e 0.33 i 16.4 q 43.6  dposB [ 0.03 -0.32]
+    ('tno2_s19_381_1739', 'search', 0) -> ('tno2_s59', 'search', 0) -> ('tno2_s73', 'search', 4)  S/N [7.9 8.2 6.7]  chi2 162.66  a 99.8 e 0.52 i 16.4 q 47.5  dposB [0.5  0.83]
+    CONTROL ('tno2_s19_381_1739', 'search', 0) -> ('tno2_s59', 'search', 0) -> ('tno2_s73', 'control', 13)  S/N [7.9 8.2 5.6]  chi2 567.19  a 165.8 e 0.90 i 16.4 q 16.6  dposB [-4.06 -3.91]
+    ('tno2_s19_381_1739', 'search', 0) -> ('tno2_s59', 'search', 0) -> ('tno2_s73', 'search', 0)  S/N [7.9 8.2 7.8]  chi2 917.03  a 295.1 e 0.90 i 16.7 q 29.5  dposB [ 4.35 -6.06]
+    ('tno2_s19_381_1739', 'search', 0) -> ('tno2_s59', 'search', 0) -> ('tno2_s73', 'search', 14)  S/N [7.9 8.2 5.7]  chi2 937.82  a 347.3 e 0.90 i 16.7 q 34.7  dposB [-2.07 -7.08]
+    CONTROL ('tno2_s19_381_1739', 'search', 0) -> ('tno2_s59', 'search', 0) -> ('tno2_s73', 'control', 12)  S/N [7.9 8.2 5.7]  chi2 1053.86  a 258.1 e 0.90 i 16.7 q 25.8  dposB [10.07 -6.51]
+    ('tno2_s19_381_1739', 'search', 0) -> ('tno2_s59', 'search', 0) -> ('tno2_s73', 'search', 5)  S/N [7.9 8.2 6.4]  chi2 1089.30  a 408.1 e 0.90 i 16.8 q 40.8  dposB [ 6.07 -7.61]
+    ('tno2_s19_381_1739', 'search', 1) -> ('tno2_s59', 'search', 0) -> ('tno2_s73', 'search', 1)  S/N [5.8 8.2 7.4]  chi2 1161.95  a 150.0 e 0.90 i 15.3 q 15.0  dposB [-0.79 -7.6 ]
+accepted chains: 1 search-only, 0 with a control (of 95 control chains tried)

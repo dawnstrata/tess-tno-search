@@ -1,0 +1,4 @@
+results/s19_vs2_gaiaM.json search: tile norm 1.475 (rebuilt 1.475); local/tile median 1.013, range 0.94-1.10
+results/s19_vs2_gaiaM.json control: tile norm 1.462 (rebuilt 1.465); local/tile median 1.029, range 0.94-1.08
+results/s19_chaos_gaiaM.json search: tile norm 1.437 (rebuilt 1.441); local/tile median 1.013, range 0.89-1.08
+results/s19_chaos_gaiaM.json control: tile norm 1.409 (rebuilt 1.408); local/tile median 1.014, range 0.90-1.06

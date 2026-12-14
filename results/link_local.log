@@ -1,0 +1,24 @@
+tiles: [('s19_vs2_gaiaM', 'search', 8), ('s19_vs2_gaiaM', 'control', 2), ('s19_chaos_gaiaM', 'search', 14), ('s19_chaos_gaiaM', 'control', 7), ('s19_tno2field_gaiaK', 'search', 8), ('s19_tno2field_gaiaK', 'control', 7), ('s45_vs2_gaiaM', 'search', 6), ('s45_vs2_gaiaM', 'control', 5), ('s45_chaos_gaiaM', 'search', 7), ('s45_chaos_gaiaM', 'control', 4), ('s73_vs2_gaiaM', 'search', 28), ('s73_vs2_gaiaM', 'control', 12), ('s73_chaos_gaiaM', 'search', 13), ('s73_chaos_gaiaM', 'control', 22)]
+2273 pairs in 55 s
+search x search: 966 pairs, 4 links
+with a control : 1307 pairs, 2 links -> chance rate 1.53e-03 per pair, expected among search pairs 1.48
+sea S19 s19_chaos_gaiaM#0 S/N 10.2  <->  sea S45 s45_chaos_gaiaM#1 S/N 7.2   chi2 0.30  D 40.5/39.9 au  a 53.3 e 0.41 i 12.0
+sea S45 s45_vs2_gaiaM#3 S/N 5.7  <->  sea S73 s73_vs2_gaiaM#0 S/N 27.5   chi2 0.89  D 35.0/36.2 au  a 58.7 e 0.61 i 15.9
+sea S19 s19_vs2_gaiaM#0 S/N 29.6  <->  sea S45 s45_vs2_gaiaM#3 S/N 5.7   chi2 1.59  D 36.0/34.6 au  a 90.7 e 0.76 i 13.8
+sea S19 s19_vs2_gaiaM#0 S/N 29.6  <->  sea S73 s73_vs2_gaiaM#0 S/N 27.5   chi2 1.65  D 35.9/35.9 au  a 39.8 e 0.07 i 14.8
+sea S45 s45_chaos_gaiaM#0 S/N 7.3  <->  con S73 s73_chaos_gaiaM#0 S/N 8.9   chi2 1.93  D 45.1/46.3 au  a 330.4 e 0.90 i 11.4
+sea S19 s19_vs2_gaiaM#0 S/N 29.6  <->  con S73 s73_chaos_gaiaM#11 S/N 5.8   chi2 2.76  D 34.3/35.1 au  a 74.8 e 0.54 i 14.5
+283 three-sector chains tried; accepted (chi2 < 12.6, 6 dof) marked *:
+  * ('s19_chaos_gaiaM', 'search', 0) -> ('s45_chaos_gaiaM', 'search', 1) -> ('s73_chaos_gaiaM', 'search', 0)  S/N [10.2  7.2  8.3]  chi2 6.00  a 45.0 e 0.13 i 12.1 q 39.2  dposB [-0.07 -0.03]
+    CONTROL ('s19_chaos_gaiaM', 'search', 0) -> ('s45_chaos_gaiaM', 'search', 1) -> ('s73_chaos_gaiaM', 'control', 11)  S/N [10.2  7.2  5.8]  chi2 92.12  a 37.8 e 0.18 i 12.3 q 31.2  dposB [-1.73 -0.46]
+    CONTROL ('s19_vs2_gaiaM', 'search', 0) -> ('s45_vs2_gaiaM', 'search', 3) -> ('s73_vs2_gaiaM', 'control', 11)  S/N [29.6  5.7  5.9]  chi2 218.05  a 51.6 e 0.52 i 13.8 q 24.7  dposB [ 3.75 -0.85]
+    CONTROL ('s19_chaos_gaiaM', 'search', 0) -> ('s45_chaos_gaiaM', 'search', 1) -> ('s73_chaos_gaiaM', 'control', 0)  S/N [10.2  7.2  8.9]  chi2 223.61  a 49.7 e 0.20 i 12.5 q 39.7  dposB [-4.76 -0.59]
+    CONTROL ('s19_chaos_gaiaM', 'search', 0) -> ('s45_chaos_gaiaM', 'search', 1) -> ('s73_chaos_gaiaM', 'control', 8)  S/N [10.2  7.2  6. ]  chi2 230.84  a 42.6 e 0.36 i 11.7 q 27.4  dposB [4.01 0.29]
+    CONTROL ('s19_chaos_gaiaM', 'search', 0) -> ('s45_chaos_gaiaM', 'search', 1) -> ('s73_chaos_gaiaM', 'control', 9)  S/N [10.2  7.2  5.9]  chi2 270.00  a 47.1 e 0.48 i 12.2 q 24.4  dposB [-0.77 -0.33]
+    CONTROL ('s19_vs2_gaiaM', 'search', 0) -> ('s45_vs2_gaiaM', 'control', 1) -> ('s73_vs2_gaiaM', 'search', 0)  S/N [29.6  6.1 27.5]  chi2 288.64  a 39.4 e 0.07 i 14.8 q 36.6  dposB [-5.29  1.34]
+    CONTROL ('s19_chaos_gaiaM', 'search', 0) -> ('s45_chaos_gaiaM', 'search', 1) -> ('s73_chaos_gaiaM', 'control', 13)  S/N [10.2  7.2  5.8]  chi2 304.40  a 55.9 e 0.39 i 12.2 q 34.1  dposB [-2.   -0.22]
+    ('s19_chaos_gaiaM', 'search', 0) -> ('s45_chaos_gaiaM', 'search', 1) -> ('s73_chaos_gaiaM', 'search', 8)  S/N [10.2  7.2  5.9]  chi2 335.55  a 61.3 e 0.73 i 12.3 q 16.6  dposB [-1.87 -0.74]
+    ('s19_chaos_gaiaM', 'search', 0) -> ('s45_chaos_gaiaM', 'search', 1) -> ('s73_chaos_gaiaM', 'search', 12)  S/N [10.2  7.2  5.5]  chi2 358.75  a 56.0 e 0.32 i 12.4 q 38.1  dposB [-4.8  -0.55]
+    CONTROL ('s19_chaos_gaiaM', 'search', 0) -> ('s45_chaos_gaiaM', 'search', 1) -> ('s73_chaos_gaiaM', 'control', 12)  S/N [10.2  7.2  5.9]  chi2 383.29  a 43.3 e 0.15 i 12.3 q 36.7  dposB [-2.56 -0.42]
+    CONTROL ('s19_chaos_gaiaM', 'search', 0) -> ('s45_chaos_gaiaM', 'search', 1) -> ('s73_chaos_gaiaM', 'control', 14)  S/N [10.2  7.2  5.7]  chi2 434.20  a 393.6 e 0.90 i 11.7 q 39.4  dposB [2.33 0.55]
+accepted chains: 1 search-only, 0 with a control (of 160 control chains tried)

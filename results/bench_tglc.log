@@ -1,0 +1,10 @@
+84922  V=19.6 baseline (donut+pca12+hp15)      forced S/N  20.8
+84922  V=19.6 gaia + donut + pca12 + hp15      forced S/N  27.2
+84922  V=19.6 gaia + donut + hp15 (no pca)     forced S/N  25.1
+84922  V=19.6 gaia + donut + pca12 + hp9       forced S/N  29.9
+84922  V=19.6 gaia + pca12 + hp15 (no donut)   forced S/N  31.7
+19521  V=20.8 baseline (donut+pca12+hp15)      forced S/N   9.3
+19521  V=20.8 gaia + donut + pca12 + hp15      forced S/N   7.9
+19521  V=20.8 gaia + donut + hp15 (no pca)     forced S/N  11.1
+19521  V=20.8 gaia + donut + pca12 + hp9       forced S/N   8.5
+19521  V=20.8 gaia + pca12 + hp15 (no donut)   forced S/N  10.5

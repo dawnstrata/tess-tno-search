@@ -1,0 +1,68 @@
+  fast: {'norm': 1.2502086162567139, 'normc': 1.2345486879348755, 'n_coarse': 1266, 'n_fine': 7075, 'n_seed': 495, 'n_fine_c': 6952, 'runtime_s': 42.2, 'n_search': 32, 'n_control': 49, 'n_search_pass': 8, 'n_control_pass': 14}
+  slow: {'norm': 0.7917094826698303, 'normc': 0.8095846772193909, 'n_coarse': 0, 'n_fine': 317, 'n_seed': 0, 'n_fine_c': 317, 'runtime_s': 1.9, 'n_search': 86, 'n_control': 74, 'n_search_pass': 13, 'n_control_pass': 19}
+results/tno2_s19_381_1739.json: old 1191.0 s, new 92 s
+  old S/N 7.9 (109,36) v=(-2.64,0.04) -> new S/N 7.8 seg_ok=True
+  old n_search/control >=6.5 pass: 1 0  new fast: 1 0  new slow: 5 9
+  fast: {'norm': 1.4400651454925537, 'normc': 1.4398622512817383, 'n_coarse': 1269, 'n_fine': 10456, 'n_seed': 2555, 'n_fine_c': 8371, 'runtime_s': 72.8, 'n_search': 218, 'n_control': 77, 'n_search_pass': 34, 'n_control_pass': 21}
+  slow: {'norm': 1.05222749710083, 'normc': 1.0356147289276123, 'n_coarse': 0, 'n_fine': 318, 'n_seed': 0, 'n_fine_c': 318, 'runtime_s': 1.0, 'n_search': 70, 'n_control': 63, 'n_search_pass': 18, 'n_control_pass': 13}
+results/tno2_s59.json: old 779.3 s, new 155 s
+  old S/N 8.2 (60,39) v=(-2.72,-0.04) -> new S/N 8.3 seg_ok=True
+  old S/N 7.0 (70,64) v=(-2.20,-0.24) -> new S/N 7.0 seg_ok=True
+  old S/N 6.6 (45,61) v=(-2.44,0.44) -> new S/N 6.6 seg_ok=True
+  old S/N 6.5 (71,63) v=(-4.48,-0.16) -> new S/N 6.5 seg_ok=True
+  old n_search/control >=6.5 pass: 4 2  new fast: 14 6  new slow: 7 4
+  fast: {'norm': 1.3429183959960938, 'normc': 1.3257219791412354, 'n_coarse': 1267, 'n_fine': 12093, 'n_seed': 2681, 'n_fine_c': 11596, 'runtime_s': 54.2, 'n_search': 220, 'n_control': 157, 'n_search_pass': 50, 'n_control_pass': 30}
+  slow: {'norm': 1.0746729373931885, 'normc': 1.067369818687439, 'n_coarse': 0, 'n_fine': 316, 'n_seed': 0, 'n_fine_c': 316, 'runtime_s': 1.4, 'n_search': 73, 'n_control': 61, 'n_search_pass': 10, 'n_control_pass': 13}
+results/tno2_s73.json: old 609.4 s, new 97 s
+  old S/N 7.8 (68,30) v=(-2.68,1.16) -> new S/N 7.8 seg_ok=True
+  old S/N 7.4 (59,40) v=(-2.72,-0.08) -> new S/N 7.4 seg_ok=True
+  old S/N 7.3 (79,30) v=(-3.64,1.48) -> new S/N 7.3 seg_ok=True
+  old S/N 6.9 (82,30) v=(-4.00,1.20) -> new S/N 6.9 seg_ok=True
+  old S/N 6.7 (62,40) v=(-1.96,0.08) -> new S/N 6.7 seg_ok=True
+  old n_search/control >=6.5 pass: 5 3  new fast: 10 6  new slow: 2 4
+  fast: {'norm': 1.4374091625213623, 'normc': 1.4059224128723145, 'n_coarse': 1267, 'n_fine': 12301, 'n_seed': 4894, 'n_fine_c': 12316, 'runtime_s': 81.2, 'n_search': 502, 'n_control': 497, 'n_search_pass': 78, 'n_control_pass': 73}
+  slow: {'norm': 0.9976168870925903, 'normc': 1.021599292755127, 'n_coarse': 0, 'n_fine': 316, 'n_seed': 0, 'n_fine_c': 316, 'runtime_s': 0.7, 'n_search': 54, 'n_control': 54, 'n_search_pass': 7, 'n_control_pass': 4}
+results/s19_chaos_gaiaM.json: old 592.7 s, new 159 s
+  old S/N 10.3 (58,40) v=(-3.72,0.16) -> new S/N 10.1 seg_ok=True
+  old S/N 7.1 (55,63) v=(-2.04,0.00) -> new S/N 7.0 seg_ok=True
+  old S/N 6.7 (58,64) v=(-5.04,-1.48) -> new S/N 6.5 seg_ok=True
+  old n_search/control >=6.5 pass: 3 0  new fast: 11 18  new slow: 7 4
+  fast: {'norm': 1.360697627067566, 'normc': 1.3797568082809448, 'n_coarse': 1267, 'n_fine': 7273, 'n_seed': 711, 'n_fine_c': 7483, 'runtime_s': 83.6, 'n_search': 58, 'n_control': 73, 'n_search_pass': 19, 'n_control_pass': 15}
+  slow: {'norm': 0.9184550046920776, 'normc': 0.8948696255683899, 'n_coarse': 0, 'n_fine': 317, 'n_seed': 0, 'n_fine_c': 317, 'runtime_s': 1.2, 'n_search': 71, 'n_control': 74, 'n_search_pass': 16, 'n_control_pass': 15}
+results/s45_chaos_gaiaM.json: old 970.6 s, new 149 s
+  old S/N 7.5 (16,81) v=(-0.48,-2.64) -> new S/N 7.4 seg_ok=True
+  old S/N 7.2 (40,59) v=(-0.48,-3.00) -> new S/N 7.2 seg_ok=True
+  old n_search/control >=6.5 pass: 2 0  new fast: 6 2  new slow: 6 7
+  fast: {'norm': 1.1982508897781372, 'normc': 1.174248456954956, 'n_coarse': 1267, 'n_fine': 12349, 'n_seed': 5409, 'n_fine_c': 12358, 'runtime_s': 62.5, 'n_search': 511, 'n_control': 327, 'n_search_pass': 91, 'n_control_pass': 79}
+  slow: {'norm': 0.7802332639694214, 'normc': 0.7772139310836792, 'n_coarse': 0, 'n_fine': 317, 'n_seed': 0, 'n_fine_c': 317, 'runtime_s': 1.4, 'n_search': 64, 'n_control': 55, 'n_search_pass': 16, 'n_control_pass': 9}
+results/s73_chaos_gaiaM.json: old 971.3 s, new 115 s
+  old S/N 8.3 (61,41) v=(-3.72,0.32) -> new S/N 8.4 seg_ok=True
+  old S/N 6.9 (21,37) v=(-2.44,0.44) -> new S/N 7.2 seg_ok=True
+  old S/N 6.7 (100,53) v=(-1.52,-0.48) -> new S/N 6.8 seg_ok=True
+  old S/N 6.5 (80,49) v=(-5.96,-0.60) -> MISSING
+  old n_search/control >=6.5 pass: 4 6  new fast: 29 23  new slow: 9 5
+  fast: {'norm': 1.4788721799850464, 'normc': 1.4689842462539673, 'n_coarse': 1267, 'n_fine': 11879, 'n_seed': 3821, 'n_fine_c': 11706, 'runtime_s': 88.4, 'n_search': 405, 'n_control': 670, 'n_search_pass': 22, 'n_control_pass': 47}
+  slow: {'norm': 1.1871999502182007, 'normc': 1.1827691793441772, 'n_coarse': 0, 'n_fine': 316, 'n_seed': 0, 'n_fine_c': 316, 'runtime_s': 0.9, 'n_search': 73, 'n_control': 62, 'n_search_pass': 5, 'n_control_pass': 4}
+results/s19_vs2_gaiaM.json: old 590.9 s, new 174 s
+  old S/N 29.4 (57,40) v=(-4.04,-0.16) -> new S/N 28.7 seg_ok=True
+  old S/N 8.2 (49,46) v=(-3.12,-0.88) -> new S/N 8.0 seg_ok=True
+  old S/N 6.7 (15,19) v=(-3.44,1.72) -> new S/N 5.8 seg_ok=True
+  old S/N 6.6 (53,31) v=(-3.56,0.92) -> new S/N 6.4 seg_ok=True
+  old n_search/control >=6.5 pass: 4 0  new fast: 5 25  new slow: 3 1
+  fast: {'norm': 1.2432281970977783, 'normc': 1.1906341314315796, 'n_coarse': 1263, 'n_fine': 11327, 'n_seed': 2474, 'n_fine_c': 9969, 'runtime_s': 119.1, 'n_search': 206, 'n_control': 131, 'n_search_pass': 28, 'n_control_pass': 30}
+  slow: {'norm': 0.8466660976409912, 'normc': 0.8388986587524414, 'n_coarse': 0, 'n_fine': 314, 'n_seed': 0, 'n_fine_c': 314, 'runtime_s': 1.0, 'n_search': 70, 'n_control': 54, 'n_search_pass': 14, 'n_control_pass': 6}
+results/s45_vs2_gaiaM.json: old 944.6 s, new 174 s
+  old S/N 6.7 (18,75) v=(-0.20,-1.56) -> new S/N 6.4 seg_ok=True
+  old n_search/control >=6.5 pass: 1 0  new fast: 2 4  new slow: 3 4
+  fast: {'norm': 1.1635807752609253, 'normc': 1.1364232301712036, 'n_coarse': 1269, 'n_fine': 12082, 'n_seed': 3505, 'n_fine_c': 11701, 'runtime_s': 51.6, 'n_search': 287, 'n_control': 132, 'n_search_pass': 70, 'n_control_pass': 37}
+  slow: {'norm': 0.7215598225593567, 'normc': 0.7392692565917969, 'n_coarse': 0, 'n_fine': 318, 'n_seed': 0, 'n_fine_c': 318, 'runtime_s': 0.7, 'n_search': 64, 'n_control': 62, 'n_search_pass': 16, 'n_control_pass': 10}
+results/s73_vs2_gaiaM.json: old 980.2 s, new 95 s
+  old S/N 27.4 (62,40) v=(-4.08,-0.16) -> new S/N 26.8 seg_ok=True
+  old S/N 8.2 (81,24) v=(-5.68,1.16) -> new S/N 7.9 seg_ok=True
+  old S/N 7.5 (75,25) v=(-5.60,1.60) -> new S/N 7.8 seg_ok=True
+  old S/N 7.5 (0,3) v=(-4.28,0.24) -> new S/N 7.4 seg_ok=True
+  old S/N 7.3 (55,20) v=(-3.40,2.00) -> new S/N 7.4 seg_ok=True
+  old S/N 6.9 (36,15) v=(-3.92,1.48) -> new S/N 6.9 seg_ok=True
+  old S/N 6.7 (34,14) v=(-4.40,1.40) -> MISSING
+  old S/N 6.7 (3,5) v=(-3.88,0.48) -> new S/N 6.6 seg_ok=True
+  old n_search/control >=6.5 pass: 13 1  new fast: 18 7  new slow: 5 4

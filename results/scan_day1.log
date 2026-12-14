@@ -1,0 +1,74 @@
+16:31:52 tile s003_14_1913_190 (field 7653) ra 2.800 dec -6.417
+  streamed 247 MB in 16 s: 1288 cadences, 1077 good -> 188 bins
+16:35:00   247 MB in 16 s, search 172 s; passing dets (search/control) fast 7/15, slow 0/1
+16:35:01   candidate C0001 S/N 9.5 fast v=(+4.40,+0.40) D [31.63795942875105, 37.91516805558699] -> 0 follow-up tiles (unpredictable)
+16:35:02   candidate C0002 S/N 8.2 fast v=(+3.36,-0.56) D [44.25853865708793, 51.24051998503542] -> 0 follow-up tiles (unpredictable)
+16:35:02 tile s003_14_1727_191 (field 7654) ra 3.722 dec -6.017
+  streamed 247 MB in 14 s: 1288 cadences, 1077 good -> 188 bins
+16:37:11   247 MB in 14 s, search 115 s; passing dets (search/control) fast 0/0, slow 0/0
+16:37:11 tile s003_14_1544_191 (field 7655) ra 4.643 dec -5.617
+  streamed 247 MB in 12 s: 1288 cadences, 1077 good -> 188 bins
+16:39:17   247 MB in 12 s, search 113 s; passing dets (search/control) fast 7/3, slow 0/0
+16:39:17   candidate C0003 S/N 10.1 fast v=(+2.56,+0.64) D None -> 0 follow-up tiles (implausible)
+16:39:17   candidate C0004 S/N 8.6 fast v=(+3.44,+0.52) D [42.14956738661914, 47.367281392520255] -> 3 follow-up tiles (followup)
+16:39:18   candidate C0005 S/N 8.2 fast v=(+4.12,+0.56) D [34.43124790523265, 39.437682525231715] -> 0 follow-up tiles (unpredictable)
+16:39:18 tile s003_14_1362_191 (field 7656) ra 5.565 dec -5.219
+  streamed 247 MB in 12 s: 1288 cadences, 1077 good -> 188 bins
+16:41:23   247 MB in 12 s, search 113 s; passing dets (search/control) fast 2/1, slow 1/1
+16:41:23   candidate C0006 S/N 7.3 slow v=(+0.96,-0.20) D None -> 0 follow-up tiles (implausible)
+16:41:23 tile s003_14_1182_191 (field 7657) ra 6.485 dec -4.820
+  streamed 247 MB in 13 s: 1288 cadences, 1077 good -> 188 bins
+16:43:46   247 MB in 13 s, search 131 s; passing dets (search/control) fast 2/1, slow 0/0
+16:43:46   candidate C0007 S/N 7.2 fast v=(+1.84,+1.08) D None -> 0 follow-up tiles (implausible)
+16:43:46 tile s003_14_1004_191 (field 7658) ra 7.405 dec -4.422
+  streamed 247 MB in 13 s: 1288 cadences, 1077 good -> 188 bins
+16:46:16   247 MB in 13 s, search 137 s; passing dets (search/control) fast 0/0, slow 0/0
+16:46:16 tile s003_14_826_191 (field 7659) ra 8.325 dec -4.025
+  streamed 247 MB in 13 s: 1288 cadences, 1077 good -> 188 bins
+16:49:26   247 MB in 13 s, search 177 s; passing dets (search/control) fast 0/0, slow 0/0
+16:49:26 tile s003_14_650_191 (field 7660) ra 9.246 dec -3.629
+  streamed 247 MB in 12 s: 1288 cadences, 1077 good -> 188 bins
+16:51:36   247 MB in 12 s, search 118 s; passing dets (search/control) fast 0/0, slow 0/0
+16:51:36 tile s003_14_474_191 (field 7661) ra 10.166 dec -3.234
+  streamed 247 MB in 16 s: 1288 cadences, 1077 good -> 188 bins
+16:53:54   247 MB in 16 s, search 122 s; passing dets (search/control) fast 0/1, slow 1/0
+16:53:54   candidate C0008 S/N 17.9 slow v=(+0.72,+0.40) D None -> 0 follow-up tiles (implausible)
+16:53:54 tile s003_14_299_192 (field 7662) ra 11.086 dec -2.840
+  streamed 247 MB in 13 s: 1288 cadences, 1077 good -> 188 bins
+16:56:18   247 MB in 13 s, search 130 s; passing dets (search/control) fast 12/15, slow 0/3
+16:56:20   candidate C0009 S/N 7.2 fast v=(+5.04,+0.92) D [26.696630472315125, 30.918849408543856] -> 0 follow-up tiles (unpredictable)
+16:56:22   candidate C0010 S/N 7.0 fast v=(+3.92,+0.52) D [35.000567509081776, 40.916971993838715] -> 0 follow-up tiles (unpredictable)
+16:56:22 tile s003_14_124_192 (field 7663) ra 12.007 dec -2.448
+  streamed 247 MB in 13 s: 1288 cadences, 1077 good -> 188 bins
+16:59:25   247 MB in 13 s, search 170 s; passing dets (search/control) fast 22/10, slow 6/2
+16:59:25   candidate C0011 S/N 7.7 fast v=(+5.48,+2.28) D None -> 0 follow-up tiles (implausible)
+16:59:25 tile s003_13_1941_192 (field 7665) ra 13.849 dec -1.666
+  streamed 247 MB in 16 s: 1288 cadences, 1077 good -> 188 bins
+17:02:54   247 MB in 16 s, search 193 s; passing dets (search/control) fast 1/10, slow 2/0
+17:02:54   candidate C0012 S/N 8.6 fast v=(+4.84,-1.76) D None -> 0 follow-up tiles (implausible)
+17:02:54   candidate C0013 S/N 7.5 slow v=(+0.68,-0.36) D None -> 0 follow-up tiles (implausible)
+17:02:54 tile s003_13_1766_192 (field 7666) ra 14.771 dec -1.278
+  streamed 247 MB in 12 s: 1288 cadences, 1077 good -> 188 bins
+17:06:20   247 MB in 12 s, search 193 s; passing dets (search/control) fast 9/7, slow 2/4
+17:06:20   candidate C0014 S/N 7.8 fast v=(+2.40,-1.16) D None -> 0 follow-up tiles (implausible)
+17:06:20   candidate C0015 S/N 7.1 slow v=(+0.88,-0.24) D None -> 0 follow-up tiles (implausible)
+17:06:20 tile s003_13_1590_193 (field 7667) ra 15.693 dec -0.892
+  streamed 247 MB in 13 s: 1288 cadences, 1077 good -> 188 bins
+17:09:44   247 MB in 13 s, search 190 s; passing dets (search/control) fast 2/13, slow 2/5
+17:09:44   candidate C0016 S/N 10.2 slow v=(+0.92,-0.24) D None -> 0 follow-up tiles (implausible)
+17:09:44 tile s003_13_1414_193 (field 7668) ra 16.616 dec -0.507
+  streamed 247 MB in 12 s: 1288 cadences, 1077 good -> 188 bins
+17:12:04   247 MB in 12 s, search 129 s; passing dets (search/control) fast 19/18, slow 8/1
+17:12:04   candidate C0017 S/N 8.3 fast v=(+4.28,-2.52) D None -> 0 follow-up tiles (implausible)
+17:12:04   candidate C0018 S/N 8.2 fast v=(+2.48,+1.48) D None -> 0 follow-up tiles (implausible)
+17:12:05   candidate C0019 S/N 7.7 fast v=(+5.52,+1.56) D None -> 0 follow-up tiles (implausible)
+17:12:05   candidate C0020 S/N 7.4 fast v=(+4.92,+1.36) D None -> 0 follow-up tiles (implausible)
+17:12:05   candidate C0021 S/N 7.4 fast v=(+3.68,+1.36) D None -> 0 follow-up tiles (implausible)
+17:12:05   candidate C0022 S/N 7.4 fast v=(+4.76,+1.68) D None -> 0 follow-up tiles (implausible)
+17:12:05   candidate C0023 S/N 7.4 fast v=(+4.48,+1.36) D None -> 0 follow-up tiles (implausible)
+17:12:05   candidate C0024 S/N 7.3 slow v=(+0.84,-0.44) D None -> 0 follow-up tiles (implausible)
+17:12:05   candidate C0025 S/N 7.2 slow v=(+0.88,-0.36) D None -> 0 follow-up tiles (implausible)
+17:12:05   candidate C0026 S/N 7.1 fast v=(+3.12,+1.28) D None -> 0 follow-up tiles (implausible)
+17:12:05   candidate C0027 S/N 7.0 slow v=(+0.80,+0.28) D None -> 0 follow-up tiles (implausible)
+17:12:05 tile s003_13_1238_194 (field 7669) ra 17.540 dec -0.124
+  streamed 247 MB in 14 s: 1288 cadences, 1077 good -> 188 bins

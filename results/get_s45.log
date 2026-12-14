@@ -1,0 +1,7 @@
+84922 V 19.717 delta 35.9181847118128 pix start/mid/end [[(np.int64(1), np.int64(3), 644, 1296)], [(np.int64(1), np.int64(3), 640, 1256)], [(np.int64(1), np.int64(3), 637, 1210)]]
+INFO: Request timeout upper limit is being changed to 1200 seconds. [astroquery.mast.cutouts]
+Downloading URL https://mast.stsci.edu/tesscut/api/v0.1/astrocut?x=80.0&y=120.0&units=px&sector=45&ra=86.11396&dec=32.5958 to data/tesscut_20261209164952.zip ... [Done]
+19521 V 20.872 delta 40.3646984561607 pix start/mid/end [[(np.int64(1), np.int64(3), 928, 1656)], [(np.int64(1), np.int64(3), 921, 1623)], [(np.int64(1), np.int64(3), 916, 1583)]]
+INFO: Request timeout upper limit is being changed to 1200 seconds. [astroquery.mast.cutouts]
+Downloading URL https://mast.stsci.edu/tesscut/api/v0.1/astrocut?x=80.0&y=120.0&units=px&sector=45&ra=88.63909&dec=31.08876 to data/tesscut_20261209165022.zip ... [Done]
+{'84922': 'data/tess-s0045-1-3_86.113960_32.595800_80x120_astrocut.fits', '19521': 'data/tess-s0045-1-3_88.639090_31.088760_80x120_astrocut.fits'}

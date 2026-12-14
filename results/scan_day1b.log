@@ -1,0 +1,26 @@
+21:25:33 tile s030_14_1676_652 (followup of C0004) ra 7.548 dec -7.103
+  streamed 727 MB in 31 s: 3783 cadences, 3165 good -> 178 bins
+21:27:26   727 MB in 31 s, search 82 s; passing dets (search/control) fast 34/16, slow 3/5
+21:27:26 tile s030_14_1778_636 (followup of C0004) ra 7.002 dec -7.237
+  streamed 727 MB in 32 s: 3783 cadences, 3165 good -> 178 bins
+21:29:21   727 MB in 32 s, search 83 s; passing dets (search/control) fast 31/18, slow 6/8
+21:29:21 tile s030_14_1613_624 (followup of C0004) ra 7.821 dec -6.822
+  streamed 727 MB in 31 s: 3783 cadences, 3165 good -> 178 bins
+21:32:33   727 MB in 31 s, search 161 s; passing dets (search/control) fast 7/31, slow 1/2
+21:32:40 candidate C0004: 0 links of 82 pairs; control 0 of 80
+21:32:40 tile s003_13_1238_194 (field 7669) ra 17.540 dec -0.124
+  streamed 247 MB in 12 s: 1288 cadences, 1077 good -> 188 bins
+21:34:34   247 MB in 12 s, search 101 s; passing dets (search/control) fast 86/90, slow 3/14
+21:34:34   candidate C0028 S/N 7.9 fast v=(+5.20,-2.48) D None -> 0 follow-up tiles (implausible)
+21:34:34   candidate C0029 S/N 7.9 fast v=(+5.04,-2.64) D None -> 0 follow-up tiles (implausible)
+21:34:34   candidate C0030 S/N 7.7 fast v=(+2.52,+0.72) D None -> 0 follow-up tiles (implausible)
+21:34:35   candidate C0031 S/N 7.7 fast v=(+5.32,+0.32) D [24.011440109444674, 27.859656365673988] -> 0 follow-up tiles (unpredictable)
+21:34:35   candidate C0032 S/N 7.4 fast v=(+4.64,-2.64) D None -> 0 follow-up tiles (implausible)
+21:34:37   candidate C0033 S/N 7.4 fast v=(+5.56,-0.16) D [22.55265757676698, 26.178757515292634] -> 0 follow-up tiles (unpredictable)
+21:34:37   candidate C0034 S/N 7.2 fast v=(+5.16,-2.72) D None -> 0 follow-up tiles (implausible)
+21:34:39   candidate C0035 S/N 7.0 fast v=(+5.16,+0.12) D [24.762554051927637, 28.599641879157467] -> 0 follow-up tiles (unpredictable)
+21:34:39   candidate C0036 S/N 7.0 fast v=(+4.32,-2.36) D None -> 0 follow-up tiles (implausible)
+21:34:39   candidate C0037 S/N 7.0 fast v=(+5.44,-1.88) D None -> 0 follow-up tiles (implausible)
+21:34:39 tile s003_13_1060_194 (field 7670) ra 18.464 dec +0.258
+  fetch retry 1: HTTPSConnectionPool(host='mast.stsci.edu', port=443): Read timed out. (read timeout=1800)
+  streamed 247 MB in 19 s: 1288 cadences, 1077 good -> 188 bins
