@@ -25,7 +25,7 @@ def query_gaia(wcs, H, W, cache, halo=6, gmax=20.0):
     """All Gaia DR3 sources with G < gmax in the cutout footprint plus a halo (cached to JSON)."""
     if cache and os.path.exists(cache):
         return {k: np.array(v, float) for k, v in json.load(open(cache)).items()}
-    # VizieR mirror of Gaia DR3 (I/355/gaiadr3; positions at epoch 2016.0). ESA's TAP was unreliable.
+    # Gaia DR3 (I/355/gaiadr3; positions at epoch 2016.0).
     from astropy.coordinates import SkyCoord
     import astropy.units as u
     ra0, dec0 = wcs.pixel_to_world_values(W / 2, H / 2)
@@ -33,36 +33,53 @@ def query_gaia(wcs, H, W, cache, halo=6, gmax=20.0):
     rc, dc = wcs.pixel_to_world_values(xs, ys)
     c0 = SkyCoord(float(ra0) * u.deg, float(dec0) * u.deg)
     rad = c0.separation(SkyCoord(np.asarray(rc) * u.deg, np.asarray(dc) * u.deg)).max()
-    # CDS VizieR / ESA TAP were down on 2026-12-09; the CfA VizieR mirror serves the same table.
-    import requests, io
-    from astropy.io import ascii
+    # Several services serve the same Gaia DR3 table and each has failed at some point (CDS + ESA down 2026-12-09,
+    # the CfA mirror's database 2026-12-10, CfA + CDS + ESA all at once 2026-12-14, when GAVO's copy still worked). Try each in turn,
+    # accept only a reply that parses as the table, and retry the whole set with backoff before giving up.
+    import requests, time as _t
     cols = 'RA_ICRS,DE_ICRS,pmRA,pmDE,Gmag,BPmag,RPmag'
-    url = 'https://vizier.cfa.harvard.edu/viz-bin/asu-tsv'
     params = {'-source': 'I/355/gaiadr3', '-c': f'{float(ra0):.6f} {float(dec0):+.6f}', '-c.rd': f'{rad.deg:.5f}',
               '-out': cols, 'Gmag': f'<{gmax}', '-out.max': 'unlimited'}
-    try:
-        txt = requests.get(url, params=params, timeout=(20, 60)).text
-    except requests.RequestException:
-        txt = ''
-    lines = [l for l in txt.splitlines() if l and not l.startswith('#')]
-    hdr = lines[0].split('\t') if lines else []
-    if 'RA_ICRS' in hdr:
+    q = lambda table: ('SELECT ra, dec, pmra, pmdec, phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag FROM ' + table +
+                       f" WHERE 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', {float(ra0):.6f}, {float(dec0):.6f}, {rad.deg:.5f}))"
+                       f' AND phot_g_mean_mag < {gmax}')
+
+    def vizier(url):
+        txt = requests.get(url, params=params, timeout=(20, 90)).text
+        lines = [l for l in txt.splitlines() if l and not l.startswith('#')]
+        hdr = lines[0].split('\t') if lines else []
+        if 'RA_ICRS' not in hdr:
+            raise ValueError(f'no Gaia table in reply: {txt[:80]!r}')
         data = [l.split('\t') for l in lines[3:] if l.count('\t') == len(hdr) - 1]
-        def m(c):
-            j = hdr.index(c)
-            return np.array([float(r[j]) if r[j].strip() else np.nan for r in data])
-        out = dict(ra=m('RA_ICRS'), dec=m('DE_ICRS'), pmra=m('pmRA'), pmdec=m('pmDE'),
-                   phot_g_mean_mag=m('Gmag'), phot_bp_mean_mag=m('BPmag'), phot_rp_mean_mag=m('RPmag'))
-    else:       # mirror down (its database was unreachable on 2026-12-10): same DR3 table from ESA's TAP
-        q = ('SELECT ra, dec, pmra, pmdec, phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag FROM gaiadr3.gaia_source '
-             f'WHERE 1=CONTAINS(POINT(ra, dec), CIRCLE({float(ra0):.6f}, {float(dec0):.6f}, {rad.deg:.5f})) '
-             f'AND phot_g_mean_mag < {gmax}')
-        r = requests.post('https://gea.esac.esa.int/tap-server/tap/sync', timeout=600,
-                          data=dict(REQUEST='doQuery', LANG='ADQL', FORMAT='csv', QUERY=q))
+        m = lambda c: np.array([float(r[hdr.index(c)]) if r[hdr.index(c)].strip() else np.nan for r in data])
+        return dict(ra=m('RA_ICRS'), dec=m('DE_ICRS'), pmra=m('pmRA'), pmdec=m('pmDE'),
+                    phot_g_mean_mag=m('Gmag'), phot_bp_mean_mag=m('BPmag'), phot_rp_mean_mag=m('RPmag'))
+
+    def tap(url, table):
+        r = requests.post(url, timeout=(20, 300), data=dict(REQUEST='doQuery', LANG='ADQL', FORMAT='csv', QUERY=q(table)))
         r.raise_for_status()
         rows = [l.split(',') for l in r.text.strip().splitlines()]
+        if not rows or rows[0][:2] != ['ra', 'dec']:
+            raise ValueError(f'no Gaia table in reply: {r.text[:80]!r}')
         hdr, data = rows[0], rows[1:]
-        out = {c: np.array([float(x[j]) if x[j].strip() else np.nan for x in data]) for j, c in enumerate(hdr)}
+        return {c: np.array([float(x[j]) if x[j].strip() else np.nan for x in data]) for j, c in enumerate(hdr)}
+
+    sources = [lambda: vizier('https://vizier.cfa.harvard.edu/viz-bin/asu-tsv'),
+               lambda: tap('https://dc.g-vo.org/tap/sync', 'gaia.dr3lite'),          # GAVO (Heidelberg): full DR3, these columns
+               lambda: tap('https://gea.esac.esa.int/tap-server/tap/sync', 'gaiadr3.gaia_source'),
+               lambda: vizier('https://vizier.cds.unistra.fr/viz-bin/asu-tsv')]
+    errs = []
+    for attempt in range(3):
+        for src in sources:
+            try:
+                out = src(); break
+            except (requests.RequestException, ValueError, IndexError) as e:
+                errs.append(repr(e)[:120])
+        else:
+            _t.sleep(30 * (attempt + 1)); continue
+        break
+    else:
+        raise RuntimeError('Gaia query failed on every service: ' + ' | '.join(errs[-3:]))
     x, y = wcs.world_to_pixel_values(out['ra'], out['dec'])
     keep = (np.asarray(x) > -halo) & (np.asarray(x) < W + halo) & (np.asarray(y) > -halo) & (np.asarray(y) < H + halo)
     out = {k: v[keep] for k, v in out.items()}

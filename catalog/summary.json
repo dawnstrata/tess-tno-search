@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 13:59 UTC",
+ "generated": "2026-12-14 14:07 UTC",
  "n_tiles": 150,
  "n_field_tiles": 88,
  "n_followup_tiles": 62,
@@ -20,10 +20,10 @@
  "candidates_by_final_status": {
   "unpredictable": 17,
   "implausible": 87,
-  "no_link": 29,
+  "no_link": 26,
   "known": 12,
-  "dropped": 5,
-  "followup": 13
+  "followup": 16,
+  "dropped": 5
  },
  "n_links": 1,
  "n_confirmed_new_objects": 0,

@@ -40,6 +40,7 @@ MIN_STATES = 20                    # of 40000 sampled (D, v_r): candidate needs 
 FOLLOWUP_FRAC = 0.5                # share of a day's time budget follow-ups may use
 FAST_SEARCHED_BETA = 32.0          # Han et al.: CCDs with >= 1/5 of their area within 30 deg of the ecliptic
 DMAX_SCAN = 2500.0
+MAX_TRIES = 3                      # a tile/field that fails this many runs is given up (and flagged)
 TILE_TIMEOUT_S = 900                # stream + search of one tile (normal: 2-4 min)
 NB_DAYS, NO_NB_FACTOR = 60, 0.3     # field ranking: another sector within NB_DAYS, else value x 0.3
 FU_WINDOW_D = 1100                 # follow-up sectors within ~3 yr (beyond, clouds outgrow 3 tiles)
@@ -376,7 +377,10 @@ def do_extend(L, day, stop):
                 try:
                     run_tile(t, L, f'third sector of {l["id"]}')
                 except Exception as e:
-                    log(f'  third-sector tile failed: {e!r}'); continue
+                    if failed_for_good(L, f'tile {tile_key(t)}', e):
+                        L['tiles'][tile_key(t)] = dict(failed=repr(e), why='third sector', mb=0,
+                                                       runtime_s=0, regimes={}, n_pass=0, n_ctrl_pass=0)
+                    save_ledger(L); continue
                 day['tiles'].append(tile_key(t)); day['followup_tiles'] += 1; save_ledger(L)
         if all(tile_key(t) in L['tiles'] for t in l['ext']['tiles']):
             r = link_extension(l); l['ext']['result'] = r
@@ -390,6 +394,14 @@ def do_extend(L, day, stop):
 
 
 # ------------------------------------------------------------------ daily run
+def failed_for_good(L, what, e):
+    """Count a failure of a tile or field. Below MAX_TRIES it is retried next run (and must not be read as a null)."""
+    n = L.setdefault('failures', {}).get(what, 0) + 1
+    L['failures'][what] = n
+    log(f'  {what} failed ({n}/{MAX_TRIES}): {e!r}')
+    return n >= MAX_TRIES
+
+
 def do_followups(L, day, stop):
     for c in sorted([c for c in L['candidates'] if c['status'] == 'followup'], key=lambda c: -c['det']['sn']):
         if stop():
@@ -401,13 +413,18 @@ def do_followups(L, day, stop):
                 try:
                     run_tile(t, L, f'followup of {c["id"]}')
                 except Exception as e:
-                    log(f'  follow-up tile failed: {e!r}'); L['tiles'][tile_key(t)] = dict(failed=repr(e), why='followup', mb=0,
-                                                                                         runtime_s=0, regimes={}, n_pass=0, n_ctrl_pass=0)
+                    if not failed_for_good(L, f'tile {tile_key(t)}', e):
+                        save_ledger(L); continue             # retried next run; the candidate stays queued
+                    L['tiles'][tile_key(t)] = dict(failed=repr(e), why='followup', mb=0,
+                                                   runtime_s=0, regimes={}, n_pass=0, n_ctrl_pass=0)
                 day['tiles'].append(tile_key(t)); day['followup_tiles'] += 1
                 save_ledger(L)
         if all(tile_key(t) in L['tiles'] for t in c['followup']):
             lk = link_candidate(c, L)
+            nbad = sum(bool(L['tiles'][tile_key(t)].get('failed')) for t in c['followup'])
             c.update(status='linked' if lk['links'] else 'no_link', link=lk)
+            if nbad:
+                c['why'] = f'{nbad} of {len(c["followup"])} follow-up tiles could not be searched (failed {MAX_TRIES} times); null is partial'
             log(f'candidate {c["id"]}: {len(lk["links"])} links of {lk["n_pairs"]} pairs; control {lk["ctrl_links"]} of {lk["n_ctrl_pairs"]}')
             for k, l in enumerate(lk['links']):
                 lid = f'{c["id"]}_L{k}'
@@ -504,8 +521,9 @@ def run(hours=2.0, nfields=None, followup=True):
         try:
             res = run_tile(t, L, f'field {f["fid"]}')
         except Exception as e:
-            log(f'  field {f["fid"]} failed: {e!r}'); L.setdefault('failed', []).append(dict(fid=f['fid'], err=repr(e)))
-            L['fields_done'].append(f['fid']); save_ledger(L); continue
+            if failed_for_good(L, f'field {f["fid"]}', e):
+                L.setdefault('failed', []).append(dict(fid=f['fid'], err=repr(e))); L['fields_done'].append(f['fid'])
+            save_ledger(L); continue
         L['fields_done'].append(f['fid']); day['tiles'].append(tile_key(t)); n += 1
         if followup:
             new_candidates(res, L, day, rel, f['fid'])
