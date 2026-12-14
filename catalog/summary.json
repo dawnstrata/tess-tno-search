@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-14 03:16 UTC",
- "n_tiles": 133,
- "n_field_tiles": 78,
- "n_followup_tiles": 55,
+ "generated": "2026-12-14 13:59 UTC",
+ "n_tiles": 150,
+ "n_field_tiles": 88,
+ "n_followup_tiles": 62,
  "sectors": [
   3,
   4,
@@ -15,15 +15,15 @@
   46,
   70
  ],
- "area_deg2_approx": 43.45,
- "n_candidates": 132,
+ "area_deg2_approx": 49.0,
+ "n_candidates": 163,
  "candidates_by_final_status": {
-  "unpredictable": 15,
-  "implausible": 74,
-  "no_link": 23,
-  "known": 9,
-  "followup": 6,
-  "dropped": 5
+  "unpredictable": 17,
+  "implausible": 87,
+  "no_link": 29,
+  "known": 12,
+  "dropped": 5,
+  "followup": 13
  },
  "n_links": 1,
  "n_confirmed_new_objects": 0,
