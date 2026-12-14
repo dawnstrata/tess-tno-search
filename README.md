@@ -65,6 +65,15 @@ deep, which signals turned out to be artifacts, and which methods saved time.
    - Put a hard per-tile timeout on downloads and searches.
    - Don't let the laptop sleep mid-run; network reads hang after sleep.
 
+## Method experiments
+
+We also test ideas that might beat brute force, and publish the results whether or not they work:
+[`docs/EXPERIMENTS.md`](docs/EXPERIMENTS.md).
+- **Experiment B (done): linking sub-threshold detections across sectors doesn't add depth.** TESS residual
+  noise at S/N 5–7 is non-Gaussian, so a third-sector confirmation needs S/N ≈ 10. That's worse than the
+  scan's single-sector threshold of 7.
+- **Experiments A (near-stationary objects) and C (Galactic-plane gaps)** are next.
+
 ## Caveats
 
 - **Depth.**
