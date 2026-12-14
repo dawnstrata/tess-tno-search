@@ -1,5 +1,7 @@
 # Open TESS search for distant solar-system objects: coverage, candidates and null results
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25174858.svg)](https://doi.org/10.5281/zenodo.25174858)
+
 A shift-and-stack search of public **TESS full-frame images** for trans-Neptunian objects (TNOs) and
 more distant bodies. This repo records **every tile searched, every candidate above threshold, and what
 happened to each one**, failures included. Anyone planning a similar search can see where we looked, how
@@ -110,7 +112,9 @@ in `docs/NOTEBOOK.md`.
   pipeline was written with Claude (Anthropic).
 - Method: follows the TESS shift-and-stack approach of Han et al. 2026b (arXiv:2611.18452).
 - Code: MIT ([`LICENSE`](LICENSE)). Data products: CC BY 4.0 ([`LICENSE-DATA.md`](LICENSE-DATA.md)).
-- Please cite using [`CITATION.cff`](CITATION.cff) (GitHub's "Cite this repository" button).
+- Please cite using [`CITATION.cff`](CITATION.cff) (GitHub's "Cite this repository" button). DOI for all versions
+  (resolves to the latest): [10.5281/zenodo.25174858](https://doi.org/10.5281/zenodo.25174858); v0.1.0 itself:
+  [10.5281/zenodo.25174859](https://doi.org/10.5281/zenodo.25174859).
 
 Data: TESS full-frame images (NASA/MAST) via TESScut; Gaia DR3 (ESA); SkyBoT (IMCCE); Pan-STARRS1 (STScI/MAST).
 

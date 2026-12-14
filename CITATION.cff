@@ -9,6 +9,14 @@ authors:
 version: "0.1.0"
 date-released: "2026-12-14"
 license: [MIT, CC-BY-4.0]
+doi: "10.5281/zenodo.25174858"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25174858"
+    description: "Concept DOI: all versions, resolves to the latest"
+  - type: doi
+    value: "10.5281/zenodo.25174859"
+    description: "Version DOI for v0.1.0"
 repository-code: "https://github.com/dawnstrata/tess-tno-search"
 abstract: >-
   A shift-and-stack search of public TESS full-frame images for trans-Neptunian and more distant
