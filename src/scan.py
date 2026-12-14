@@ -466,6 +466,14 @@ def finish(L, day):
         import export_public; export_public.main()
     except Exception as e:
         log(f'catalog export failed: {e!r}')
+    if SCAN == 'scan' and os.environ.get('SCAN_PUBLISH', '1') == '1':   # push catalog/ + scan/ to GitHub
+        import subprocess
+        try:
+            r = subprocess.run(['zsh', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'tools', 'publish.sh')],
+                               capture_output=True, text=True, timeout=300)
+            log((r.stdout + r.stderr).strip() or 'publish: no output')
+        except Exception as e:
+            log(f'publish failed: {e!r}')
 
 
 def run(hours=2.0, nfields=None, followup=True):
