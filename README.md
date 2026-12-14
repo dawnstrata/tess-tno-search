@@ -89,7 +89,7 @@ src/            pipeline: stream_cut, fastsearch, followup, link, scan, ps1_*, e
 results/        validation pilot outputs (known-object recoveries, injection-recovery, TNO-2 recovery)
 refs/           field list (scan_fields.json), tile and region definitions
 docs/NOTEBOOK.md   detailed lab notebook of the pilot and the scan's development
-tools/          optional daily launcher (macOS launchd)
+tools/          daily launcher (macOS launchd) and publish.sh, which pushes catalog/ + scan/ after every run
 ```
 
 ## Reproduce
@@ -101,7 +101,7 @@ python -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python src/export_public.py        # rebuild catalog/ from scan/
 ```
 
-Each run reads `scan/ledger.json` and continues where the last one stopped. Pilot reproduction steps are
+Each run reads `scan/ledger.json` and continues where the last one stopped. Commits titled "Scan update …" come from that automatic publish step, so the git history is a dated log of the search. Pilot reproduction steps are
 in `docs/NOTEBOOK.md`.
 
 ## Credit, license, citation
