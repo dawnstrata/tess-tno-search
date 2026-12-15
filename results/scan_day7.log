@@ -1,0 +1,117 @@
+12:58:20 tile s070_22_105_459 (followup of C0078) ra 21.421 dec +8.977
+  streamed 2061 MB in 133 s: 10730 cadences, 9788 good -> 186 bins
+13:00:41   follow-up tile failed: ValueError('could not convert string to float: \'<html lang="en">\'')
+13:00:49 candidate C0078: 0 links of 73 pairs; control 1 of 59
+13:00:49 tile s042_42_1366_1154 (followup of C0066) ra 44.633 dec +9.256
+  streamed 679 MB in 39 s: 3534 cadences, 3423 good -> 196 bins
+13:03:07   679 MB in 39 s, search 100 s; passing dets (search/control) fast 26/27, slow 8/2
+13:03:07 tile s042_42_1355_1194 (followup of C0066) ra 44.836 dec +9.376
+  streamed 679 MB in 42 s: 3534 cadences, 3423 good -> 196 bins
+13:05:29   679 MB in 42 s, search 100 s; passing dets (search/control) fast 9/19, slow 1/6
+13:05:29 tile s042_42_1295_1142 (followup of C0066) ra 44.447 dec +9.626
+  streamed 679 MB in 38 s: 3534 cadences, 3423 good -> 196 bins
+13:08:06   679 MB in 38 s, search 119 s; passing dets (search/control) fast 8/5, slow 3/3
+13:08:27 candidate C0066: 0 links of 137 pairs; control 0 of 197
+13:08:27 tile s043_11_2014_1071 (followup of C0079) ra 20.573 dec +8.416
+  streamed 655 MB in 50 s: 3408 cadences, 2794 good -> 158 bins
+13:10:46   655 MB in 50 s, search 89 s; passing dets (search/control) fast 12/17, slow 2/7
+13:10:48 candidate C0079: 0 links of 14 pairs; control 0 of 24
+13:10:48 tile s043_14_273_474 (followup of C0126) ra 6.649 dec +1.538
+  streamed 655 MB in 50 s: 3408 cadences, 2794 good -> 158 bins
+13:11:47   follow-up tile failed: ValueError('could not convert string to float: \'<html lang="en">\'')
+13:11:47 candidate C0126: 0 links of 0 pairs; control 0 of 0
+13:11:47 tile s043_14_173_235 (followup of C0125) ra 5.196 dec +1.529
+  streamed 655 MB in 48 s: 3408 cadences, 2794 good -> 158 bins
+13:14:16   655 MB in 48 s, search 101 s; passing dets (search/control) fast 0/1, slow 0/0
+13:14:16 candidate C0125: 0 links of 0 pairs; control 0 of 1
+13:14:16 tile s043_24_156_502 (followup of C0102) ra 28.806 dec +11.486
+  streamed 655 MB in 48 s: 3408 cadences, 3011 good -> 169 bins
+13:16:34   655 MB in 48 s, search 89 s; passing dets (search/control) fast 6/5, slow 2/2
+13:16:34 tile s070_31_2032_957 (followup of C0102) ra 28.882 dec +11.820
+  streamed 2061 MB in 152 s: 10730 cadences, 9906 good -> 187 bins
+13:21:16   2061 MB in 152 s, search 130 s; passing dets (search/control) fast 2/3, slow 2/5
+13:21:16 tile s070_31_2032_959 (followup of C0102) ra 28.892 dec +11.824
+  streamed 2061 MB in 154 s: 10730 cadences, 9906 good -> 187 bins
+13:24:12   follow-up tile failed: ValueError('could not convert string to float: \'<html lang="en">\'')
+13:24:13 candidate C0102: 0 links of 12 pairs; control 0 of 15
+13:24:13 tile s042_32_281_466 (field 9805) ra 16.059 dec +5.757
+  streamed 679 MB in 52 s: 3534 cadences, 2874 good -> 166 bins
+13:26:49   679 MB in 52 s, search 104 s; passing dets (search/control) fast 19/23, slow 1/0
+13:27:10   candidate C0133 S/N 9.4 fast v=(-0.80,-4.28) D [22.48779838264598, 29.383268892089227] -> 0 follow-up tiles (unpredictable)
+13:27:30   candidate C0134 S/N 7.8 fast v=(-0.52,-4.64) D [19.26513051256745, 24.669744383658998] -> 0 follow-up tiles (unpredictable)
+13:27:55   known object: 2009 SM380 (Trojan, V 21.5) 59" away
+13:27:55   candidate C0135 S/N 7.1 fast v=(+0.52,-4.68) D [18.880473443326068, 23.94213874952303] -> 0 follow-up tiles (known)
+13:27:55 tile s042_32_280_643 (field 9806) ra 16.988 dec +6.138
+  streamed 679 MB in 51 s: 3534 cadences, 2874 good -> 166 bins
+13:30:40   679 MB in 51 s, search 113 s; passing dets (search/control) fast 3/6, slow 0/0
+13:30:40   candidate C0136 S/N 13.1 fast v=(-1.16,-3.72) D None -> 0 follow-up tiles (implausible)
+13:30:40   candidate C0137 S/N 13.0 fast v=(+2.96,-5.00) D None -> 0 follow-up tiles (implausible)
+WARNING: NoResultsWarning: No objects were found with the query constraints. [astroquery.imcce.core]
+13:30:58   candidate C0138 S/N 12.1 fast v=(-0.80,-3.52) D [28.347554499921632, 34.249053133434046] -> 1 follow-up tiles (followup)
+13:30:58 tile s042_32_279_819 (field 9807) ra 17.919 dec +6.518
+  streamed 679 MB in 48 s: 3534 cadences, 2874 good -> 166 bins
+13:33:35   679 MB in 48 s, search 109 s; passing dets (search/control) fast 17/15, slow 0/0
+13:33:35   candidate C0139 S/N 7.8 fast v=(-0.64,-2.52) D None -> 0 follow-up tiles (implausible)
+13:33:54   candidate C0140 S/N 7.1 fast v=(+0.20,-1.76) D [58.834457813029616, 73.40138883153509] -> 4 follow-up tiles (followup)
+13:33:54 tile s042_32_279_994 (field 9808) ra 18.851 dec +6.895
+  streamed 679 MB in 50 s: 3534 cadences, 2874 good -> 166 bins
+13:34:52   field 9808 failed: ValueError('could not convert string to float: \'<html lang="en">\'')
+13:34:52 tile s042_32_278_1167 (field 9809) ra 19.785 dec +7.271
+  streamed 679 MB in 51 s: 3534 cadences, 2874 good -> 166 bins
+13:35:53   field 9809 failed: ValueError('could not convert string to float: \'<html lang="en">\'')
+13:35:53 tile s042_32_278_1339 (field 9810) ra 20.721 dec +7.644
+  streamed 679 MB in 51 s: 3534 cadences, 2874 good -> 166 bins
+13:38:17   679 MB in 51 s, search 94 s; passing dets (search/control) fast 6/6, slow 0/3
+13:38:17   candidate C0141 S/N 7.0 fast v=(+2.36,-4.92) D None -> 0 follow-up tiles (implausible)
+13:38:17 tile s042_32_278_1510 (field 9811) ra 21.658 dec +8.015
+  streamed 679 MB in 52 s: 3534 cadences, 2874 good -> 166 bins
+13:40:59   679 MB in 52 s, search 110 s; passing dets (search/control) fast 9/13, slow 7/4
+13:41:08   candidate C0142 S/N 8.9 fast v=(+0.12,-5.40) D [14.42155442531425, 15.480585834776784] -> 1 follow-up tiles (followup)
+13:41:13   candidate C0143 S/N 8.6 fast v=(+0.72,-5.52) D [14.401817850710321, 15.090112000710068] -> 4 follow-up tiles (followup)
+13:41:13   candidate C0144 S/N 8.1 fast v=(+0.24,-5.80) D None -> 0 follow-up tiles (implausible)
+13:41:13   candidate C0145 S/N 8.1 slow v=(-0.16,-0.64) D None -> 0 follow-up tiles (implausible)
+13:41:31   candidate C0146 S/N 7.5 fast v=(+0.60,-3.04) D [27.39267881960383, 36.81478564198858] -> 1 follow-up tiles (followup)
+13:41:31   candidate C0147 S/N 7.1 fast v=(+1.08,-2.76) D None -> 0 follow-up tiles (implausible)
+13:41:31 tile s042_32_277_1681 (field 9812) ra 22.597 dec +8.383
+  streamed 679 MB in 48 s: 3534 cadences, 2874 good -> 166 bins
+13:44:28   679 MB in 48 s, search 129 s; passing dets (search/control) fast 5/4, slow 0/0
+13:44:28   candidate C0148 S/N 10.8 fast v=(-0.92,-2.20) D None -> 0 follow-up tiles (implausible)
+13:44:45   candidate C0149 S/N 7.2 fast v=(-0.16,-1.88) D [47.79065507904888, 61.74567735954852] -> 1 follow-up tiles (followup)
+13:45:05   candidate C0150 S/N 7.0 fast v=(-0.64,-4.28) D [15.381258703234156, 22.01651982603176] -> 1 follow-up tiles (followup)
+13:45:05 tile s042_32_277_1851 (field 9813) ra 23.538 dec +8.749
+  streamed 679 MB in 54 s: 3534 cadences, 2874 good -> 166 bins
+13:47:22   679 MB in 54 s, search 82 s; passing dets (search/control) fast 16/0, slow 8/0
+13:47:39   candidate C0151 S/N 8.6 fast v=(+0.16,-2.76) D [27.876739624619745, 35.95373507328868] -> 1 follow-up tiles (followup)
+13:47:39   candidate C0152 S/N 7.5 slow v=(+0.24,-0.68) D None -> 0 follow-up tiles (implausible)
+WARNING: NoResultsWarning: No objects were found with the query constraints. [astroquery.imcce.core]
+13:47:53   candidate C0153 S/N 7.2 slow v=(+0.12,-0.92) D [100.46833219813634, 132.0065036925203] -> 1 follow-up tiles (followup)
+13:47:53 tile s042_33_1859_1671 (field 9817) ra 27.323 dec +10.186
+  streamed 679 MB in 51 s: 3534 cadences, 2874 good -> 166 bins
+13:48:55   field 9817 failed: ValueError('could not convert string to float: \'<html lang="en">\'')
+13:48:55 tile s042_33_1859_1500 (field 9818) ra 28.274 dec +10.538
+  streamed 679 MB in 50 s: 3534 cadences, 2874 good -> 166 bins
+13:51:20   679 MB in 50 s, search 96 s; passing dets (search/control) fast 10/4, slow 5/0
+13:51:20 tile s042_33_1858_1329 (field 9819) ra 29.228 dec +10.887
+  streamed 679 MB in 51 s: 3534 cadences, 2874 good -> 166 bins
+13:53:55   679 MB in 50 s, search 105 s; passing dets (search/control) fast 2/3, slow 3/1
+13:53:56   candidate C0154 S/N 9.3 fast v=(+0.72,+5.24) D None -> 0 follow-up tiles (implausible)
+13:53:56 tile s042_33_1858_1157 (field 9820) ra 30.184 dec +11.232
+  streamed 679 MB in 51 s: 3534 cadences, 2874 good -> 166 bins
+13:55:07   field 9820 failed: ValueError('could not convert string to float: \'<html lang="en">\'')
+13:55:07 tile s042_33_1857_983 (field 9821) ra 31.143 dec +11.575
+  streamed 679 MB in 58 s: 3534 cadences, 2874 good -> 166 bins
+13:57:33   679 MB in 58 s, search 88 s; passing dets (search/control) fast 19/11, slow 4/1
+13:57:33   candidate C0155 S/N 11.5 fast v=(+0.64,+4.72) D None -> 0 follow-up tiles (implausible)
+13:57:33   candidate C0156 S/N 11.5 fast v=(+0.88,+4.56) D None -> 0 follow-up tiles (implausible)
+13:57:53   candidate C0157 S/N 10.8 fast v=(+1.16,+3.84) D [14.790920861093356, 22.811195239330747] -> 1 follow-up tiles (followup)
+13:58:10   candidate C0158 S/N 10.3 fast v=(+0.96,+3.84) D [14.641599492162904, 20.313044807525895] -> 1 follow-up tiles (followup)
+13:58:27   candidate C0159 S/N 10.2 fast v=(+1.56,+3.84) D [14.800248103951258, 21.71665783579984] -> 1 follow-up tiles (followup)
+13:58:44   known object: 2002 PV164 (MB>Inner, V 20.9) 49" away
+13:58:44   candidate C0160 S/N 9.2 fast v=(+0.68,+2.64) D [22.072177962489043, 34.07868267072446] -> 1 follow-up tiles (known)
+13:59:01   candidate C0161 S/N 8.3 fast v=(+0.16,+2.48) D [22.6334062580503, 33.18395424330289] -> 1 follow-up tiles (followup)
+13:59:01   candidate C0162 S/N 7.5 fast v=(+0.00,+4.28) D None -> 0 follow-up tiles (implausible)
+13:59:11   known object: 2001 XB219 (MB>Middle, V 21.4) 11" away
+13:59:11   candidate C0163 S/N 7.1 fast v=(-0.72,+3.96) D [14.534116865951527, 17.098338715125234] -> 1 follow-up tiles (known)
+13:59:11 report: scan/reports/2026-12-14_1258.md
+exported 150 tiles, 163 candidates, 1 links -> catalog/
+13:59:16 publish: pushed (150 tiles, 163 candidates, 0 confirmed)
