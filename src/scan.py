@@ -32,7 +32,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 SCAN = os.environ.get('SCAN_DIR', 'scan')
-FIELDS = 'refs/scan_fields.json'
+FIELDS = os.environ.get('SCAN_FIELDS', 'refs/scan_fields.json')
 LEDGER = f'{SCAN}/ledger.json'
 MIN_FREE_GB, MAX_SCAN_MB = 5.0, 300.0
 CAND_SN = 7.0

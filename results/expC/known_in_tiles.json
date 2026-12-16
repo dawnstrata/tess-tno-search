@@ -1,0 +1,1002 @@
+[
+ {
+  "set": "main",
+  "key": "s003_14_1913_190",
+  "b": -67.2,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s003_14_1727_191",
+  "b": -67.2,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s003_14_1544_191",
+  "b": -67.1,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s003_14_1362_191",
+  "b": -67.0,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s003_14_1182_191",
+  "b": -66.9,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s003_14_1004_191",
+  "b": -66.7,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s003_14_826_191",
+  "b": -66.5,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s003_14_650_191",
+  "b": -66.2,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s003_14_474_191",
+  "b": -66.0,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s003_14_299_192",
+  "b": -65.7,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s003_14_124_192",
+  "b": -65.3,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s003_13_1941_192",
+  "b": -64.5,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s003_13_1766_192",
+  "b": -64.1,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s003_13_1590_193",
+  "b": -63.6,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s003_13_1414_193",
+  "b": -63.1,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s003_13_1238_194",
+  "b": -62.6,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s003_13_1060_194",
+  "b": -62.1,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s003_13_881_195",
+  "b": -61.5,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s003_13_700_195",
+  "b": -61.0,
+  "beta": -7.0,
+  "objects": [
+   {
+    "name": "C/2012 F3",
+    "type": "Comet",
+    "V": 0.0,
+    "recovered": false
+   }
+  ]
+ },
+ {
+  "set": "main",
+  "key": "s003_13_518_196",
+  "b": -60.4,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s003_13_334_196",
+  "b": -59.7,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s003_13_147_196",
+  "b": -59.1,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s004_14_1976_190",
+  "b": -55.8,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s004_14_1789_190",
+  "b": -55.0,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s004_14_1604_191",
+  "b": -54.3,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s004_14_1422_191",
+  "b": -53.6,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s004_14_1242_191",
+  "b": -52.9,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s004_14_1063_191",
+  "b": -52.1,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s004_14_885_191",
+  "b": -51.4,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s004_14_709_191",
+  "b": -50.6,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s004_14_533_191",
+  "b": -49.8,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s004_14_357_191",
+  "b": -49.0,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s004_14_183_192",
+  "b": -48.2,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s004_13_1999_192",
+  "b": -46.7,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s004_13_1824_192",
+  "b": -45.9,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s004_13_1649_192",
+  "b": -45.0,
+  "beta": -7.0,
+  "objects": [
+   {
+    "name": "2018 VA14",
+    "type": "MB>Hilda",
+    "V": 21.14,
+    "recovered": false
+   }
+  ]
+ },
+ {
+  "set": "main",
+  "key": "s004_13_1473_193",
+  "b": -44.2,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s004_13_1297_194",
+  "b": -43.4,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s004_13_1119_194",
+  "b": -42.6,
+  "beta": -7.0,
+  "objects": [
+   {
+    "name": "Uni",
+    "type": "KBO>Classical>Main",
+    "V": 19.92,
+    "recovered": true
+   }
+  ]
+ },
+ {
+  "set": "main",
+  "key": "s004_13_941_195",
+  "b": -41.8,
+  "beta": -7.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s004_13_761_195",
+  "b": -40.9,
+  "beta": -7.0,
+  "objects": [
+   {
+    "name": "2000 JX73",
+    "type": "MB>Hilda",
+    "V": 18.66,
+    "recovered": false
+   }
+  ]
+ },
+ {
+  "set": "main",
+  "key": "s042_32_107_994",
+  "b": -54.6,
+  "beta": 0.0,
+  "objects": [
+   {
+    "name": "2009 RX62",
+    "type": "Trojan",
+    "V": 20.28,
+    "recovered": false
+   },
+   {
+    "name": "2005 QS48",
+    "type": "MB>Hilda",
+    "V": 18.12,
+    "recovered": false
+   }
+  ]
+ },
+ {
+  "set": "main",
+  "key": "s042_32_107_1167",
+  "b": -54.1,
+  "beta": 0.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s042_32_107_1339",
+  "b": -53.6,
+  "beta": 0.0,
+  "objects": [
+   {
+    "name": "2009 UO179",
+    "type": "Trojan",
+    "V": 21.44,
+    "recovered": false
+   }
+  ]
+ },
+ {
+  "set": "main",
+  "key": "s042_32_107_1510",
+  "b": -53.0,
+  "beta": 0.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s042_32_107_1681",
+  "b": -52.4,
+  "beta": 0.0,
+  "objects": [
+   {
+    "name": "2008 RT69",
+    "type": "Trojan",
+    "V": 20.32,
+    "recovered": false
+   }
+  ]
+ },
+ {
+  "set": "main",
+  "key": "s042_32_107_1851",
+  "b": -51.9,
+  "beta": 0.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s042_33_2029_1842",
+  "b": -50.0,
+  "beta": -0.0,
+  "objects": [
+   {
+    "name": "2002 ED51",
+    "type": "Trojan",
+    "V": 20.21,
+    "recovered": false
+   },
+   {
+    "name": "2009 RP64",
+    "type": "Trojan",
+    "V": 21.43,
+    "recovered": true
+   }
+  ]
+ },
+ {
+  "set": "main",
+  "key": "s042_33_2029_1672",
+  "b": -49.4,
+  "beta": -0.0,
+  "objects": [
+   {
+    "name": "2002 CY279",
+    "type": "Trojan",
+    "V": 20.76,
+    "recovered": false
+   }
+  ]
+ },
+ {
+  "set": "main",
+  "key": "s042_33_2029_1501",
+  "b": -48.7,
+  "beta": -0.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s042_33_2029_1330",
+  "b": -48.1,
+  "beta": 0.0,
+  "objects": [
+   {
+    "name": "Balios",
+    "type": "Trojan",
+    "V": 18.33,
+    "recovered": false
+   },
+   {
+    "name": "2009 SC211",
+    "type": "Trojan",
+    "V": 21.14,
+    "recovered": false
+   }
+  ]
+ },
+ {
+  "set": "main",
+  "key": "s042_33_2029_1158",
+  "b": -47.4,
+  "beta": 0.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s042_33_2028_985",
+  "b": -46.7,
+  "beta": -0.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s045_21_2031_311",
+  "b": 30.6,
+  "beta": -0.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s045_21_2031_130",
+  "b": 31.5,
+  "beta": -0.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s045_32_107_56",
+  "b": 32.3,
+  "beta": 0.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s045_32_107_239",
+  "b": 33.1,
+  "beta": 0.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s045_32_107_418",
+  "b": 33.9,
+  "beta": -0.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s045_32_107_596",
+  "b": 34.7,
+  "beta": -0.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s045_32_107_772",
+  "b": 35.5,
+  "beta": -0.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s045_32_107_947",
+  "b": 36.3,
+  "beta": -0.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s045_32_107_1120",
+  "b": 37.0,
+  "beta": -0.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s045_32_107_1293",
+  "b": 37.8,
+  "beta": -0.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s045_32_107_1464",
+  "b": 38.6,
+  "beta": -0.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s045_32_107_1635",
+  "b": 39.4,
+  "beta": -0.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s045_32_107_1806",
+  "b": 40.1,
+  "beta": -0.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s045_33_2027_144",
+  "b": 49.3,
+  "beta": -0.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s042_21_1862_1658",
+  "b": -60.8,
+  "beta": -1.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s042_21_1862_1487",
+  "b": -60.6,
+  "beta": -1.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s042_21_1861_1315",
+  "b": -60.4,
+  "beta": -1.0,
+  "objects": [
+   {
+    "name": "2011 WG32",
+    "type": "Trojan",
+    "V": 21.04,
+    "recovered": false
+   }
+  ]
+ },
+ {
+  "set": "main",
+  "key": "s042_21_1861_1143",
+  "b": -60.2,
+  "beta": -1.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s042_21_1860_970",
+  "b": -59.9,
+  "beta": -1.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s042_21_1859_795",
+  "b": -59.7,
+  "beta": -1.0,
+  "objects": [
+   {
+    "name": "2008 PK19",
+    "type": "Trojan",
+    "V": 20.9,
+    "recovered": false
+   }
+  ]
+ },
+ {
+  "set": "main",
+  "key": "s042_21_1858_619",
+  "b": -59.4,
+  "beta": -1.0,
+  "objects": [
+   {
+    "name": "2020 PE75",
+    "type": "Centaur",
+    "V": 21.44,
+    "recovered": false
+   }
+  ]
+ },
+ {
+  "set": "main",
+  "key": "s042_21_1858_441",
+  "b": -59.0,
+  "beta": -1.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s042_21_1856_261",
+  "b": -58.7,
+  "beta": -1.0,
+  "objects": [
+   {
+    "name": "2009 SU154",
+    "type": "Trojan",
+    "V": 21.1,
+    "recovered": false
+   }
+  ]
+ },
+ {
+  "set": "main",
+  "key": "s042_21_1855_80",
+  "b": -58.3,
+  "beta": -1.0,
+  "objects": [
+   {
+    "name": "2003 FZ36",
+    "type": "Trojan",
+    "V": 20.65,
+    "recovered": false
+   }
+  ]
+ },
+ {
+  "set": "main",
+  "key": "s042_32_283_105",
+  "b": -57.9,
+  "beta": -1.0,
+  "objects": [
+   {
+    "name": "2013 CN210",
+    "type": "Trojan",
+    "V": 21.49,
+    "recovered": false
+   },
+   {
+    "name": "2009 SW216",
+    "type": "Trojan",
+    "V": 20.3,
+    "recovered": false
+   }
+  ]
+ },
+ {
+  "set": "main",
+  "key": "s042_32_281_466",
+  "b": -57.0,
+  "beta": -1.0,
+  "objects": [
+   {
+    "name": "2009 SM380",
+    "type": "Trojan",
+    "V": 21.45,
+    "recovered": true
+   }
+  ]
+ },
+ {
+  "set": "main",
+  "key": "s042_32_280_643",
+  "b": -56.5,
+  "beta": -1.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s042_32_279_819",
+  "b": -56.0,
+  "beta": -1.0,
+  "objects": [
+   {
+    "name": "2002 GB129",
+    "type": "MB>Hilda",
+    "V": 20.89,
+    "recovered": false
+   }
+  ]
+ },
+ {
+  "set": "main",
+  "key": "s042_32_278_1339",
+  "b": -54.4,
+  "beta": -1.0,
+  "objects": []
+ },
+ {
+  "set": "main",
+  "key": "s042_32_278_1510",
+  "b": -53.8,
+  "beta": -1.0,
+  "objects": [
+   {
+    "name": "2009 RK12",
+    "type": "Trojan",
+    "V": 21.1,
+    "recovered": false
+   }
+  ]
+ },
+ {
+  "set": "main",
+  "key": "s042_32_277_1681",
+  "b": -53.3,
+  "beta": -1.0,
+  "objects": [
+   {
+    "name": "2010 VO46",
+    "type": "Trojan",
+    "V": 21.26,
+    "recovered": false
+   }
+  ]
+ },
+ {
+  "set": "main",
+  "key": "s042_32_277_1851",
+  "b": -52.7,
+  "beta": -1.0,
+  "objects": [
+   {
+    "name": "1997 TR28",
+    "type": "Trojan",
+    "V": 19.59,
+    "recovered": false
+   },
+   {
+    "name": "1996 RD29",
+    "type": "Trojan",
+    "V": 20.4,
+    "recovered": false
+   }
+  ]
+ },
+ {
+  "set": "main",
+  "key": "s042_33_1859_1500",
+  "b": -49.5,
+  "beta": -1.0,
+  "objects": [
+   {
+    "name": "C/2023 X4",
+    "type": "Comet",
+    "V": 0.0,
+    "recovered": false
+   },
+   {
+    "name": "2009 SU143",
+    "type": "Trojan",
+    "V": 21.19,
+    "recovered": false
+   },
+   {
+    "name": "2000 AL16",
+    "type": "Trojan",
+    "V": 19.3,
+    "recovered": false
+   }
+  ]
+ },
+ {
+  "set": "main",
+  "key": "s042_33_1858_1329",
+  "b": -48.8,
+  "beta": -1.0,
+  "objects": [
+   {
+    "name": "2002 EC24",
+    "type": "Trojan",
+    "V": 20.26,
+    "recovered": false
+   },
+   {
+    "name": "2000 AX130",
+    "type": "Trojan",
+    "V": 19.86,
+    "recovered": false
+   }
+  ]
+ },
+ {
+  "set": "main",
+  "key": "s042_33_1857_983",
+  "b": -47.4,
+  "beta": -1.0,
+  "objects": []
+ },
+ {
+  "set": "expC",
+  "key": "s043_42_266_700",
+  "b": -9.2,
+  "beta": -1.0,
+  "objects": []
+ },
+ {
+  "set": "expC",
+  "key": "s006_23_212_660",
+  "b": -4.0,
+  "beta": -33.0,
+  "objects": []
+ },
+ {
+  "set": "expC",
+  "key": "s043_42_264_876",
+  "b": -8.3,
+  "beta": -1.0,
+  "objects": []
+ },
+ {
+  "set": "expC",
+  "key": "s018_24_1793_654",
+  "b": -2.5,
+  "beta": 33.0,
+  "objects": []
+ },
+ {
+  "set": "expC",
+  "key": "s043_42_256_1736",
+  "b": -4.0,
+  "beta": -1.0,
+  "objects": [
+   {
+    "name": "2000 AL233",
+    "type": "Trojan",
+    "V": 20.19,
+    "recovered": false
+   }
+  ]
+ },
+ {
+  "set": "expC",
+  "key": "s018_24_1782_1016",
+  "b": -1.1,
+  "beta": 35.0,
+  "objects": []
+ },
+ {
+  "set": "expC",
+  "key": "s043_43_1886_1790",
+  "b": -0.5,
+  "beta": -1.0,
+  "objects": []
+ },
+ {
+  "set": "expC",
+  "key": "s033_23_146_667",
+  "b": 0.9,
+  "beta": -33.0,
+  "objects": []
+ },
+ {
+  "set": "expC",
+  "key": "s043_43_1890_931",
+  "b": 3.8,
+  "beta": -1.0,
+  "objects": []
+ },
+ {
+  "set": "expC",
+  "key": "s007_23_536_1345",
+  "b": 9.2,
+  "beta": -37.0,
+  "objects": []
+ },
+ {
+  "set": "expC",
+  "key": "s044_32_277_1817",
+  "b": 8.2,
+  "beta": -1.0,
+  "objects": []
+ },
+ {
+  "set": "expC",
+  "key": "s018_24_1605_1353",
+  "b": -0.4,
+  "beta": 37.0,
+  "objects": []
+ },
+ {
+  "set": "expC",
+  "key": "s043_41_1912_702",
+  "b": -7.6,
+  "beta": 2.0,
+  "objects": []
+ },
+ {
+  "set": "expC",
+  "key": "s006_23_470_1529",
+  "b": -7.2,
+  "beta": -38.0,
+  "objects": []
+ },
+ {
+  "set": "expC",
+  "key": "s043_41_1912_877",
+  "b": -6.8,
+  "beta": 2.0,
+  "objects": []
+ },
+ {
+  "set": "expC",
+  "key": "s007_23_133_1576",
+  "b": 10.0,
+  "beta": -38.0,
+  "objects": []
+ },
+ {
+  "set": "expC",
+  "key": "s043_41_1909_1738",
+  "b": -2.4,
+  "beta": 2.0,
+  "objects": []
+ },
+ {
+  "set": "expC",
+  "key": "s054_24_1670_1182",
+  "b": -9.9,
+  "beta": 36.0,
+  "objects": []
+ },
+ {
+  "set": "expC",
+  "key": "s043_44_232_1787",
+  "b": 1.0,
+  "beta": 2.0,
+  "objects": []
+ },
+ {
+  "set": "expC",
+  "key": "s007_23_616_1688",
+  "b": 7.6,
+  "beta": -39.0,
+  "objects": []
+ },
+ {
+  "set": "expC",
+  "key": "s043_44_241_927",
+  "b": 5.4,
+  "beta": 2.0,
+  "objects": []
+ },
+ {
+  "set": "expC",
+  "key": "s007_23_261_1735",
+  "b": 8.8,
+  "beta": -39.0,
+  "objects": []
+ },
+ {
+  "set": "expC",
+  "key": "s043_44_252_217",
+  "b": 8.8,
+  "beta": 2.0,
+  "objects": []
+ },
+ {
+  "set": "expC",
+  "key": "s033_23_353_1367",
+  "b": -1.8,
+  "beta": -37.0,
+  "objects": []
+ }
+]

@@ -76,7 +76,9 @@ We also test ideas that might beat brute force, and publish the results whether 
   T ≲ 15.** Star-model and resampling residuals in a static TESS image are ~100× the photon noise and don't
   cancel between sectors, so nothing fainter than Pluto-class brightness can be found that way. By-product:
   the scan loses 1.7 mag of depth at its slowest rates (0.15 px/d) compared with 0.5 px/d.
-- **Experiment C (Galactic-plane gaps)** is next.
+- **Experiment C (done): Galactic-plane fields no TESS search had covered.** No new object in 24 fields, but
+  plane fields are barely shallower (≤ 0.16 mag) with the Gaia star model and give 9× fewer false candidates, so
+  they cost under half as much search time per field. The scan's zero weight for the plane is too harsh.
 
 ## Caveats
 

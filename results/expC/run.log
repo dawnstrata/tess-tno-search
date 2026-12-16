@@ -1,0 +1,146 @@
+11:29:34 tile s043_42_266_700 (field 9868) ra 79.214 dec +22.066
+  streamed 655 MB in 27 s: 3408 cadences, 3390 good -> 190 bins
+11:31:43   655 MB in 27 s, search 102 s; passing dets (search/control) fast 2/2, slow 0/3
+11:31:43 tile s006_23_212_660 (field 1858) ra 103.689 dec -10.324
+  streamed 191 MB in 10 s: 993 cadences, 981 good -> 165 bins
+11:32:59   191 MB in 10 s, search 66 s; passing dets (search/control) fast 16/14, slow 6/14
+11:32:59 tile s043_42_264_876 (field 9869) ra 80.290 dec +22.137
+  streamed 655 MB in 27 s: 3408 cadences, 3390 good -> 190 bins
+11:35:04   655 MB in 27 s, search 98 s; passing dets (search/control) fast 3/1, slow 0/0
+11:35:04   candidate C0001 S/N 7.9 fast v=(-0.64,-1.28) D None -> 0 follow-up tiles (implausible)
+11:35:04 tile s018_24_1793_654 (field 21481) ra 52.774 dec +53.178
+  streamed 213 MB in 11 s: 1107 cadences, 1103 good -> 185 bins
+11:36:21   213 MB in 11 s, search 66 s; passing dets (search/control) fast 7/5, slow 9/4
+11:36:21   candidate C0002 S/N 7.4 slow v=(-0.56,+0.16) D None -> 0 follow-up tiles (implausible)
+11:36:21 tile s043_42_256_1736 (field 9874) ra 85.687 dec +22.380
+  streamed 655 MB in 30 s: 3408 cadences, 3390 good -> 190 bins
+11:38:17   655 MB in 30 s, search 85 s; passing dets (search/control) fast 2/5, slow 0/0
+11:38:17 tile s018_24_1782_1016 (field 22081) ra 52.200 dec +55.166
+  streamed 213 MB in 11 s: 1107 cadences, 1103 good -> 185 bins
+11:39:35   213 MB in 11 s, search 68 s; passing dets (search/control) fast 1/3, slow 0/1
+11:39:35 tile s043_43_1886_1790 (field 9878) ra 90.013 dec +22.439
+  streamed 655 MB in 27 s: 3408 cadences, 3396 good -> 190 bins
+11:41:41   655 MB in 27 s, search 99 s; passing dets (search/control) fast 2/12, slow 0/5
+11:41:41 tile s033_23_146_667 (field 1864) ra 109.738 dec -11.142
+  streamed 671 MB in 27 s: 3495 cadences, 3485 good -> 195 bins
+11:43:35   671 MB in 26 s, search 87 s; passing dets (search/control) fast 6/5, slow 8/8
+11:43:35 tile s043_43_1890_931 (field 9883) ra 95.420 dec +22.345
+  streamed 655 MB in 28 s: 3408 cadences, 3396 good -> 190 bins
+11:45:50   655 MB in 28 s, search 108 s; passing dets (search/control) fast 0/0, slow 0/0
+11:45:50 tile s007_23_536_1345 (field 1317) ra 123.855 dec -18.310
+  streamed 210 MB in 10 s: 1093 cadences, 1086 good -> 183 bins
+11:47:21   210 MB in 10 s, search 80 s; passing dets (search/control) fast 9/7, slow 10/15
+11:47:21   candidate C0003 S/N 7.7 slow v=(+0.76,-0.36) D None -> 0 follow-up tiles (implausible)
+11:47:21 tile s044_32_277_1817 (field 9888) ra 100.812 dec +22.064
+  streamed 630 MB in 28 s: 3278 cadences, 3116 good -> 175 bins
+11:49:15   630 MB in 28 s, search 86 s; passing dets (search/control) fast 9/6, slow 3/2
+11:49:37   candidate C0004 S/N 7.3 slow v=(+0.08,-0.84) D [15.713485048016237, 62.15556136351514] -> 4 follow-up tiles (followup)
+11:49:37 tile s018_24_1605_1353 (field 22666) ra 49.935 dec +56.858
+  streamed 213 MB in 14 s: 1107 cadences, 1103 good -> 185 bins
+11:51:02   213 MB in 14 s, search 70 s; passing dets (search/control) fast 3/4, slow 1/2
+11:51:02 tile s043_41_1912_702 (field 10948) ra 79.007 dec +25.060
+  streamed 655 MB in 27 s: 3408 cadences, 3395 good -> 190 bins
+11:53:25   655 MB in 27 s, search 116 s; passing dets (search/control) fast 0/3, slow 0/0
+11:53:25 tile s006_23_470_1529 (field 1170) ra 102.465 dec -15.222
+  streamed 191 MB in 10 s: 993 cadences, 981 good -> 165 bins
+11:55:12   191 MB in 10 s, search 97 s; passing dets (search/control) fast 18/15, slow 2/1
+11:55:13   candidate C0005 S/N 8.4 fast v=(+3.56,-2.08) D None -> 0 follow-up tiles (implausible)
+11:55:13   candidate C0006 S/N 7.4 slow v=(+0.84,+0.44) D None -> 0 follow-up tiles (implausible)
+11:55:13 tile s043_41_1912_877 (field 10949) ra 80.109 dec +25.132
+  streamed 655 MB in 26 s: 3408 cadences, 3395 good -> 190 bins
+11:57:27   655 MB in 26 s, search 109 s; passing dets (search/control) fast 4/7, slow 1/2
+11:57:27 tile s007_23_133_1576 (field 1193) ra 125.998 dec -19.961
+  streamed 210 MB in 11 s: 1093 cadences, 1086 good -> 183 bins
+11:59:21   210 MB in 11 s, search 102 s; passing dets (search/control) fast 12/10, slow 3/3
+11:59:21   candidate C0007 S/N 8.4 fast v=(+2.16,-0.80) D None -> 0 follow-up tiles (implausible)
+11:59:21   candidate C0008 S/N 8.4 slow v=(+0.68,-0.36) D None -> 0 follow-up tiles (implausible)
+11:59:21   candidate C0009 S/N 7.6 fast v=(+2.88,-0.72) D None -> 0 follow-up tiles (implausible)
+11:59:21 tile s043_41_1909_1738 (field 10954) ra 85.631 dec +25.379
+  streamed 655 MB in 26 s: 3408 cadences, 3395 good -> 190 bins
+12:20:29 tile s043_43_1852_83 (followup of C0004) ra 100.528 dec +21.861
+  streamed 655 MB in 28 s: 3408 cadences, 3396 good -> 190 bins
+12:22:33   655 MB in 28 s, search 97 s; passing dets (search/control) fast 3/8, slow 1/0
+12:22:33 tile s043_43_1851_118 (followup of C0004) ra 100.322 dec +21.872
+  streamed 655 MB in 103 s: 3408 cadences, 3396 good -> 190 bins
+12:26:00   655 MB in 103 s, search 104 s; passing dets (search/control) fast 6/5, slow 0/0
+12:26:00 tile s045_11_1836_767 (followup of C0004) ra 100.215 dec +21.857
+  streamed 663 MB in 27 s: 3450 cadences, 3240 good -> 184 bins
+12:27:58   663 MB in 27 s, search 91 s; passing dets (search/control) fast 6/7, slow 1/1
+12:27:58 tile s045_11_1837_802 (followup of C0004) ra 100.005 dec +21.876
+  streamed 663 MB in 30 s: 3450 cadences, 3240 good -> 184 bins
+12:29:59   663 MB in 30 s, search 91 s; passing dets (search/control) fast 3/2, slow 2/2
+12:30:01 candidate C0004: 0 links of 22 pairs; control 0 of 25
+12:30:01 tile s043_41_1909_1738 (field 10954) ra 85.631 dec +25.379
+  streamed 655 MB in 59 s: 3408 cadences, 3395 good -> 190 bins
+12:32:10   655 MB in 59 s, search 71 s; passing dets (search/control) fast 3/5, slow 0/0
+12:32:10 tile s054_24_1670_1182 (field 22575) ra 304.169 dec +17.351
+  streamed 692 MB in 30 s: 3605 cadences, 2819 good -> 161 bins
+12:34:01   692 MB in 30 s, search 81 s; passing dets (search/control) fast 15/10, slow 6/7
+12:34:01   candidate C0010 S/N 9.7 slow v=(-0.56,-0.28) D None -> 0 follow-up tiles (implausible)
+12:34:01   candidate C0011 S/N 7.1 fast v=(-3.08,-1.48) D None -> 0 follow-up tiles (implausible)
+12:34:01 tile s043_44_232_1787 (field 10958) ra 90.058 dec +25.439
+  streamed 655 MB in 32 s: 3408 cadences, 3396 good -> 190 bins
+12:36:16   655 MB in 32 s, search 103 s; passing dets (search/control) fast 4/1, slow 0/0
+12:36:16 tile s007_23_616_1688 (field 1070) ra 123.085 dec -20.181
+  streamed 210 MB in 29 s: 1093 cadences, 1086 good -> 183 bins
+12:38:24   210 MB in 28 s, search 99 s; passing dets (search/control) fast 7/4, slow 2/3
+12:38:24   candidate C0012 S/N 8.5 slow v=(+0.20,-0.08) D None -> 0 follow-up tiles (implausible)
+12:38:24   candidate C0013 S/N 7.2 slow v=(+0.48,+0.12) D None -> 0 follow-up tiles (implausible)
+12:38:24 tile s043_44_241_927 (field 10963) ra 95.593 dec +25.341
+  streamed 655 MB in 28 s: 3408 cadences, 3396 good -> 190 bins
+12:40:39   655 MB in 28 s, search 107 s; passing dets (search/control) fast 1/4, slow 0/0
+12:40:39 tile s007_23_261_1735 (field 1072) ra 125.130 dec -20.756
+  streamed 210 MB in 11 s: 1093 cadences, 1086 good -> 183 bins
+12:42:14   210 MB in 11 s, search 84 s; passing dets (search/control) fast 11/10, slow 3/1
+12:42:14   candidate C0014 S/N 9.6 slow v=(+0.88,-0.28) D None -> 0 follow-up tiles (implausible)
+12:42:14   candidate C0015 S/N 8.6 slow v=(+0.84,+0.16) D None -> 0 follow-up tiles (implausible)
+12:42:14   candidate C0016 S/N 7.3 fast v=(+4.80,-2.64) D None -> 0 follow-up tiles (implausible)
+12:42:14 tile s043_44_252_217 (field 10967) ra 100.008 dec +25.125
+  streamed 655 MB in 27 s: 3408 cadences, 3396 good -> 190 bins
+12:44:07   655 MB in 27 s, search 85 s; passing dets (search/control) fast 4/1, slow 0/2
+12:44:07 tile s033_23_353_1367 (field 1302) ra 108.599 dec -15.015
+  streamed 671 MB in 29 s: 3495 cadences, 3485 good -> 195 bins
+12:46:09   671 MB in 29 s, search 94 s; passing dets (search/control) fast 6/8, slow 4/6
+WARNING: NoResultsWarning: No objects were found with the query constraints. [astroquery.imcce.core]
+12:46:13   candidate C0017 S/N 9.0 slow v=(+0.80,+0.08) D [184.3712758872942, 228.7258466164507] -> 3 follow-up tiles (followup)
+12:46:13   candidate C0018 S/N 7.6 slow v=(+0.52,-0.24) D None -> 0 follow-up tiles (implausible)
+12:46:13   candidate C0019 S/N 7.3 slow v=(+0.84,+0.16) D None -> 0 follow-up tiles (implausible)
+12:46:13 tile s007_24_1042_1323 (followup of C0017) ra 108.056 dec -15.083
+  streamed 210 MB in 11 s: 1093 cadences, 1086 good -> 182 bins
+12:47:43   210 MB in 11 s, search 78 s; passing dets (search/control) fast 5/12, slow 5/3
+12:47:43 tile s007_24_1048_1356 (followup of C0017) ra 107.974 dec -15.260
+  streamed 210 MB in 12 s: 1093 cadences, 1086 good -> 182 bins
+12:49:18   210 MB in 12 s, search 84 s; passing dets (search/control) fast 8/7, slow 0/2
+12:49:18 tile s034_24_2032_1448 (followup of C0017) ra 108.366 dec -15.201
+  streamed 670 MB in 28 s: 3489 cadences, 3474 good -> 195 bins
+12:51:37   670 MB in 28 s, search 111 s; passing dets (search/control) fast 5/9, slow 3/2
+12:51:40 candidate C0017: 1 links of 26 pairs; control 0 of 35
+12:52:02 extend C0017_L0: S34, 1 tiles, cover 1.0, spread 0.026 deg
+12:52:02 tile s034_24_2032_1449 (third sector of C0017_L0) ra 108.364 dec -15.206
+  streamed 670 MB in 28 s: 3489 cadences, 3474 good -> 195 bins
+12:54:20   670 MB in 28 s, search 110 s; passing dets (search/control) fast 9/7, slow 0/2
+/Users/crw59/Desktop/Science/tess_tno_search/src/link.py:34: RuntimeWarning: overflow encountered in sinh
+  s = np.sqrt(-z[n]); S[n] = (np.sinh(s) - s) / s ** 3; C[n] = (np.cosh(s) - 1) / (-z[n])
+/Users/crw59/Desktop/Science/tess_tno_search/src/link.py:34: RuntimeWarning: overflow encountered in cosh
+  s = np.sqrt(-z[n]); S[n] = (np.sinh(s) - s) / s ** 3; C[n] = (np.cosh(s) - 1) / (-z[n])
+/Users/crw59/Desktop/Science/tess_tno_search/src/link.py:182: RuntimeWarning: invalid value encountered in scalar divide
+  dX = F / dF; X -= dX
+/Users/crw59/Desktop/Science/tess_tno_search/src/link.py:180: RuntimeWarning: invalid value encountered in scalar add
+  F = R0 * vr0 / sm * X * X * C + (1 - alpha * R0) * X ** 3 * S + R0 * X - sm * dt
+/Users/crw59/Desktop/Science/tess_tno_search/src/link.py:181: RuntimeWarning: invalid value encountered in scalar add
+  dF = R0 * vr0 / sm * X * (1 - alpha * X * X * S) + (1 - alpha * R0) * X * X * C + R0
+/Users/crw59/Desktop/Science/tess_tno_search/.venv/lib/python3.11/site-packages/numpy/linalg/_linalg.py:2768: RuntimeWarning: overflow encountered in dot
+  sqnorm = x.dot(x)
+/Users/crw59/Desktop/Science/tess_tno_search/src/link.py:34: RuntimeWarning: invalid value encountered in subtract
+  s = np.sqrt(-z[n]); S[n] = (np.sinh(s) - s) / s ** 3; C[n] = (np.cosh(s) - 1) / (-z[n])
+/Users/crw59/Desktop/Science/tess_tno_search/src/link.py:34: RuntimeWarning: invalid value encountered in divide
+  s = np.sqrt(-z[n]); S[n] = (np.sinh(s) - s) / s ** 3; C[n] = (np.cosh(s) - 1) / (-z[n])
+/Users/crw59/Desktop/Science/tess_tno_search/src/link.py:34: RuntimeWarning: overflow encountered in power
+  s = np.sqrt(-z[n]); S[n] = (np.sinh(s) - s) / s ** 3; C[n] = (np.cosh(s) - 1) / (-z[n])
+/Users/crw59/Desktop/Science/tess_tno_search/src/link.py:180: RuntimeWarning: overflow encountered in scalar power
+  F = R0 * vr0 / sm * X * X * C + (1 - alpha * R0) * X ** 3 * S + R0 * X - sm * dt
+/Users/crw59/Desktop/Science/tess_tno_search/src/link.py:180: RuntimeWarning: overflow encountered in scalar multiply
+  F = R0 * vr0 / sm * X * X * C + (1 - alpha * R0) * X ** 3 * S + R0 * X - sm * dt
+12:54:36 three-sector C0017_L0: 0 of 9 chains pass; control 0 of 9
+12:54:36 report: results/expC/reports/2026-12-16_1220.md
+exported 32 tiles, 19 candidates, 1 links -> results/expC/catalog/

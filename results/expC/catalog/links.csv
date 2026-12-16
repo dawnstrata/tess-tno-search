@@ -1,0 +1,2 @@
+link_id,cand_id,n_sectors,tiles,chi2,a_au,e,i_deg,q_au,third_sector,third_sector_tiles,third_sector_chains,third_sector_pass,third_sector_control_chains,third_sector_control_pass,ps1_nights,outcome
+C0017_L0,C0017,2,s007_24_1042_1323 s033_23_353_1367,0.766665,1473.94,0.899997,58.4208,147.399,34,1,9,0,9,0,,failed third sector

@@ -8,7 +8,66 @@ the numbers needed to judge it and the code to rerun it.
 |---|---|---|
 | **B** | Link sub-threshold detections (S/N 5.5–7) across sectors, then confirm with a forced stack in a third sector | **Done (2026-12-14): doesn't add depth with the current noise model**; details below |
 | **A** | Recover near-stationary objects (the most distant ones) that the per-pixel median subtraction erases, by comparing deep per-sector images | **Done (2026-12-16): works only for T ≲ 15, brighter than every known TNO but Pluto**; details below |
-| C | Target fields earlier surveys left uncovered (ecliptic crossings of the Galactic plane) with a bright-object sweep | planned |
+| **C** | Target Galactic-plane fields no TESS search has covered | **Done (2026-12-16): no new object in 24 fields; plane fields cost less than half as much per field as the scan's own**; details below |
+
+---
+
+## Experiment C: Galactic-plane gaps
+
+**Idea.**
+- Ground-based surveys avoid the Galactic plane because it is crowded, so TNOs there are under-discovered.
+  With the Gaia star model, TESS stacks work in crowded fields (TNO-2, found blind in the pilot, is 5° from the plane).
+- The scan's field ranking gives |b| < 10° zero weight, and Han et al. 2026b searched only 1–6 px/d within 32° of
+  the ecliptic (they did search the plane there). That leaves two kinds of field no TESS search has covered:
+  - **G1**, |b| < 10°, |β| < 20°: ecliptic crossings of the plane, at slow rates (0.15–1 px/d);
+  - **G2**, |b| < 10°, |β| > 32°: plane at high ecliptic latitude, at both rate ranges.
+- Question: is a field there worth as much search time as the scan's usual off-plane fields?
+
+**Method** ([`src/expC.py`](../src/expC.py), [`src/expC_known.py`](../src/expC_known.py)).
+- 12 fields per group, ranked by the scan's own value-per-cost with the plane penalty removed, at most one per
+  5°×5° cell, all with a second sector within 60 days (so candidates can be followed up).
+- G1 fields all sit at the anticentre crossing (RA 79–101°, Dec +22–25°): the Sagittarius crossing (RA ≈ 270°,
+  Dec ≈ −23°) has no second sector close in time. G2 fields are in Perseus/Cassiopeia (RA 50–53°, Dec +53–57°),
+  Monoceros/Puppis (RA 102–126°, Dec −10 to −21°) and Vulpecula (RA 304°).
+- The scan's full pipeline, unchanged (stream, star model, both rate ranges, time-reversed control, orbit
+  plausibility, follow-up, Lambert link, third sector), in a separate ledger (`results/expC/`).
+- Sensitivity check: every known TNO, Centaur and Jupiter Trojan with V < 21.5 inside every searched field tile
+  (SkyBoT, from TESS), main scan and experiment C alike.
+
+**Result** (field tiles only; detections at S/N ≥ 7 that pass the consistency test):
+
+| | fields | search | control | trial-map scatter, fast / slow | plausible candidates per field | search time per field, incl. follow-up |
+|---|---|---|---|---|---|---|
+| main scan (off-plane) | 88 | 163 | 177 | 1.21 / 0.94 | 0.73 | 6.1 min (16 follow-ups still queued) |
+| G1 plane × ecliptic | 12 | 2 | 12 | 1.41 / 1.08 | 0.08 | } 2.6 min |
+| G2 plane, high β | 12 | 17 | 22 | 1.21 / 0.78 | 0.08 | } |
+
+- **No new object.** Two candidates had plausible orbits:
+  - C0004 (S/N 7.3, slow, 16–62 au) didn't link (0 of 22 pairs; control 0 of 25).
+  - C0017 (S/N 9.0, slow, 184–229 au) linked to an S/N 7.1 detection in Sector 7 (χ² 0.8), then failed its third
+    sector, S34 (0 of 9 chains; control 0 of 9). The link has e pegged at the 0.9 prior limit, a = 1,474 au and
+    i = 58°, and both detections sit at the same trial velocity: the usual signature of a chance link.
+- **Plane fields are not much shallower.** The scatter of the trial maps, which sets how far S/N is deflated, is
+  16% higher in G1 (≈ 0.16 mag shallower) and no higher in G2.
+- **They produce far fewer false candidates.** Only 1 in 12 plane fields gave a candidate with plausible orbits,
+  against 3 in 4 off-plane. Most of the scan's cost is follow-up of such candidates, so a plane field costs 2.6
+  minutes in total against 6.1 for an off-plane one.
+- G1 shows fewer search than control detections (2 against 12; binomial p ≈ 0.01), a hint that crowded-field
+  residuals aren't time-symmetric. With 12 tiles that's a note, not a result.
+- **Known objects can't calibrate this.** The 88 off-plane tiles hold just 2 known TNOs/Centaurs with V < 21.5
+  (Uni, V = 19.9, recovered; 2020 PE75, V = 21.4, missed), and the 24 plane tiles hold none. At the off-plane
+  density we'd expect 0.5, so their absence says nothing either way.
+
+**What it means.**
+- Searching the plane costs no more depth worth mentioning, and less than half the time per field, so the scan's
+  rule that plane fields are worthless (its "depth factor" of 0 for |b| < 10°) is wrong for the slow range and for
+  |β| > 32°. Whether they hold more undiscovered objects can't be settled with 24 fields: the expected number of
+  detectable objects in any 24 fields is well below one.
+- **Lesson for other searches:** with a Gaia forward model, crowding is not the reason to skip the Galactic plane in
+  TESS. The real limit there is follow-up geometry: the Sagittarius crossing has no closely spaced second sector.
+
+**Outputs.** `results/expC/`: ledger, tile detection lists, run report, public-format catalog of these fields,
+`summary.json` (the table above), `known_in_tiles.json` (the SkyBoT census).
 
 ---
 

@@ -1,0 +1,64 @@
+{
+ "main_offplane:all": {
+  "tiles": 88,
+  "hours": 3.43,
+  "mb": 40989,
+  "sn7_fast_search": 116,
+  "sn7_fast_control": 136,
+  "sn7_slow_search": 47,
+  "sn7_slow_control": 41,
+  "candidates": 163,
+  "status": {
+   "unpredictable": 17,
+   "implausible": 87,
+   "no_link": 25,
+   "known": 12,
+   "linked": 1,
+   "followup": 16,
+   "dropped": 5
+  },
+  "plausible_unknown": 64,
+  "known": 12,
+  "plausible_unknown_per_hour": 18.66,
+  "median_norm_fast": 1.2108045816421509,
+  "median_norm_slow": 0.9432174861431122
+ },
+ "expC:G1": {
+  "tiles": 12,
+  "hours": 0.43,
+  "mb": 7830,
+  "sn7_fast_search": 1,
+  "sn7_fast_control": 6,
+  "sn7_slow_search": 1,
+  "sn7_slow_control": 6,
+  "candidates": 2,
+  "status": {
+   "implausible": 1,
+   "no_link": 1
+  },
+  "plausible_unknown": 1,
+  "known": 0,
+  "plausible_unknown_per_hour": 2.35,
+  "median_norm_fast": 1.4084357023239136,
+  "median_norm_slow": 1.0815219283103943
+ },
+ "expC:G2": {
+  "tiles": 12,
+  "hours": 0.33,
+  "mb": 3895,
+  "sn7_fast_search": 5,
+  "sn7_fast_control": 6,
+  "sn7_slow_search": 12,
+  "sn7_slow_control": 16,
+  "candidates": 17,
+  "status": {
+   "implausible": 16,
+   "linked": 1
+  },
+  "plausible_unknown": 1,
+  "known": 0,
+  "plausible_unknown_per_hour": 3.01,
+  "median_norm_fast": 1.2122174501419067,
+  "median_norm_slow": 0.7801894545555115
+ }
+}
