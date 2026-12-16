@@ -7,8 +7,92 @@ the numbers needed to judge it and the code to rerun it.
 | | Idea | Status |
 |---|---|---|
 | **B** | Link sub-threshold detections (S/N 5.5–7) across sectors, then confirm with a forced stack in a third sector | **Done (2026-12-14): doesn't add depth with the current noise model**; details below |
-| A | Recover near-stationary objects (the most distant ones) that the per-pixel median subtraction erases, by comparing deep per-sector images | planned |
+| **A** | Recover near-stationary objects (the most distant ones) that the per-pixel median subtraction erases, by comparing deep per-sector images | **Done (2026-12-16): works only for T ≲ 15, brighter than every known TNO but Pluto**; details below |
 | C | Target fields earlier surveys left uncovered (ecliptic crossings of the Galactic plane) with a bright-object sweep | planned |
+
+---
+
+## Experiment A: the near-stationary blind spot
+
+**Idea.**
+- The scan subtracts each pixel's median over the sector, so anything moving less than about one PSF in
+  27 days (rate < 0.15 px/d) is erased along with the stars. Depending on the tile that means objects beyond
+  ~60 au (slowest-reflex tiles) to ~1,100 au (fastest).
+- Skip the median subtraction. Make one deep, star-subtracted image per sector, find point sources, and keep
+  those that are absent at the same sky position in another sector of the same field. A faint star missing
+  from Gaia appears in every sector; a TNO out to ~500 au moves ≥ 4 px in a year and does not.
+
+**Method** ([`src/stationary.py`](../src/stationary.py)).
+- Per sector: Gaia forward star model subtracted from every 3-h bin, spatial high-pass only, sigma-clipped
+  weighted mean over the sector (clipping removes asteroid passages), Gaussian matched filter. S/N is measured
+  against the robust *spatial* scatter, so faint-star confusion counts as noise.
+- Every peak at S/N ≥ 5 is measured (forced, in each sector's own pixel frame, no resampling) at the same sky
+  position in every other sector. "Unique" = at least 5σ brighter there than in each other sector, and below
+  2.5σ in each. It must also pass the scan's 6-segment consistency test within its own sector.
+- Control: the same procedure on negative peaks (holes). Real objects are only positive; subtraction residuals
+  give both signs.
+- Test field: the TNO-2 field (RA 82.6–83.3°, Dec 38.7–39.1°, near the Galactic plane), covered by Sectors 19
+  (two cutouts), 59 and 73.
+- Depth comparison on the same S73 tile: point sources planted in the pixels (a) static, through this method;
+  (b) moving at 0.03–0.5 px/d, through the scan's own preprocessing and stack, forced at the true velocity.
+
+**Result 1: the deep images are dominated by static structure, and it doesn't cancel between sectors.**
+
+| sector | spatial scatter of the deep image (e⁻/s) | photon-noise level (e⁻/s) |
+|---|---|---|
+| S19 (cutout 1) | 2.50 | 0.018 |
+| S19 (cutout 2) | 2.01 | 0.016 |
+| S59 | 3.29 | 0.021 |
+| S73 | 1.98 | 0.016 |
+
+- The scatter is over 100× the photon noise: Gaia-model residuals plus stars below Gaia's limit.
+- Between sectors that structure barely correlates (r = 0.4–0.6), so subtracting one sector from another doesn't
+  remove it (difference scatter 2.4–4.3 e⁻/s). Even two overlapping cutouts of the *same* sector, identical
+  pixels, differ by 1.9 e⁻/s, because the star model is fitted separately to each.
+- Classic image differencing instead of the star model (warp sector B onto A, fit a 7×7 PSF-matching kernel,
+  subtract) is worse: 3.7 e⁻/s between sectors (0.84 within one sector). TESS's undersampled PSF can't be
+  resampled across sectors and cameras cleanly enough.
+
+**Result 2: candidates match the control.**
+- 35 positive "unique" sources passing the segment test against 29 negative ones. Requiring the source to be
+  absent but not *negative* in the other sectors: 14 against 14. No excess; all are subtraction residuals.
+
+**Result 3: depth.** TESS magnitude T from 15,000 e⁻/s at T = 10.
+
+| method, motion | S/N per injected e⁻/s | flux for detection | T limit |
+|---|---|---|---|
+| this method, static (S/N 6 peak: 17/20 found) | 0.071 | 85 e⁻/s | 15.6 |
+| this method, static (flagged unique: 16/20 at S/N 10, 19/20 at S/N 20) | 0.071 | 141 e⁻/s | 15.1 |
+| scan stack, 0.5 px/d (S/N 7) | 2.17 | 3.2 e⁻/s | 19.2 |
+| scan stack, 0.15 px/d (slow-regime lower edge) | 0.48 | 15 e⁻/s | 17.5 |
+| scan stack, 0.10 px/d | 0.23 | 30 e⁻/s | 16.8 |
+| scan stack, 0.06 px/d | 0.074 | 95 e⁻/s | 15.5 |
+| scan stack, 0.03 px/d | 0.007 | 1,000 e⁻/s | 12.9 |
+
+(Crowded tile near the Galactic plane, so all limits are shallower than in a typical field.)
+
+**What it means.**
+- The stationary method only beats the scan's own stack below ~0.06 px/d, and only for objects brighter than
+  T ≈ 15. Every known TNO except Pluto is fainter than that (Makemake, the brightest after Pluto, is V ≈ 17).
+  On this tile 0.06 px/d corresponds to ~2,900 au; nothing plausible that far is that bright.
+- So experiment A cannot find anything new, and we did not run it beyond the test field.
+- **A by-product for the scan itself:** the median subtraction costs depth well before 0.15 px/d. At the
+  slow regime's lower edge an object gives 4.5× less S/N than at 0.5 px/d (1.7 mag shallower). The scan's
+  `dist_slow_au` column is the distance reach for *bright* objects; for faint ones it is closer to the
+  distance at ~0.3–0.5 px/d.
+- **Lesson for other searches:** in TESS full-frame images, a static-sky template from other sectors is
+  ~100× noisier than photon noise, because of star-model and resampling residuals. Searches for very distant,
+  near-stationary objects in TESS need a within-sector method (motion is the only clean discriminant), and
+  physics caps that: the signal of a 1–4 px drift scales roughly with the drift.
+
+**Cost.** About 1 minute per sector per tile (star model + deep image) on 8 cores, no extra downloads beyond
+the scan's own; the four-sector test field took 3.7 minutes.
+
+**Outputs.**
+- `results/stationary/tno2_field.json`: every peak, both signs, with forced fluxes in the other sectors.
+- `results/stationary/tno2_field_deep.npz`: the deep images and masks.
+- `results/stationary/inject_static.json`: injection recovery for this method.
+- `results/stationary/scan_depth_s073.json`: the scan stack's S/N against drift rate.
 
 ---
 

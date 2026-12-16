@@ -1,0 +1,524 @@
+{
+ "gain": 0.1406702995300293,
+ "sig": 1.984050989151001,
+ "paths": [
+  "data/binned/tess-s0073-1-3_82.927795_38.820363_120x80_astrocut.npz",
+  "data/binned/tess-s0019-1-4_82.630241_38.890882_120x80_astrocut.npz",
+  "data/binned/tess-s0019-1-4_82.940000_39.010000_120x80_astrocut.npz"
+ ],
+ "results": [
+  {
+   "sn": 6.0,
+   "flux_es": 84.62560272216797,
+   "n": 20,
+   "det": 17,
+   "unique": 2,
+   "flag": 2,
+   "rate": 0.0,
+   "items": [
+    {
+     "x": 20.48,
+     "y": 33.41,
+     "det": true,
+     "sn": 6.56,
+     "unique": false,
+     "flag": false
+    },
+    {
+     "x": 58.4,
+     "y": 72.69,
+     "det": true,
+     "sn": 6.98,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 64.45,
+     "y": 24.83,
+     "det": true,
+     "sn": 5.97,
+     "unique": false,
+     "flag": false
+    },
+    {
+     "x": 73.34,
+     "y": 58.81,
+     "det": true,
+     "sn": 7.39,
+     "unique": false,
+     "flag": false
+    },
+    {
+     "x": 10.28,
+     "y": 41.94,
+     "det": true,
+     "sn": 7.84,
+     "unique": false,
+     "flag": false
+    },
+    {
+     "x": 100.67,
+     "y": 38.09,
+     "det": true,
+     "sn": 7.83,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 78.73,
+     "y": 68.5,
+     "det": true,
+     "sn": 5.45,
+     "unique": false,
+     "flag": false
+    },
+    {
+     "x": 46.52,
+     "y": 27.54,
+     "det": true,
+     "sn": 5.07,
+     "unique": false,
+     "flag": false
+    },
+    {
+     "x": 17.44,
+     "y": 49.05,
+     "det": true,
+     "sn": 6.32,
+     "unique": false,
+     "flag": false
+    },
+    {
+     "x": 76.62,
+     "y": 35.32,
+     "det": true,
+     "sn": 6.7,
+     "unique": false,
+     "flag": false
+    },
+    {
+     "x": 33.84,
+     "y": 57.89,
+     "det": true,
+     "sn": 7.77,
+     "unique": false,
+     "flag": false
+    },
+    {
+     "x": 17.85,
+     "y": 19.82,
+     "det": true,
+     "sn": 7.95,
+     "unique": false,
+     "flag": false
+    },
+    {
+     "x": 48.13,
+     "y": 72.28,
+     "det": true,
+     "sn": 8.12,
+     "unique": false,
+     "flag": false
+    },
+    {
+     "x": 28.6,
+     "y": 67.54,
+     "det": false,
+     "sn": null,
+     "unique": false,
+     "flag": false
+    },
+    {
+     "x": 51.84,
+     "y": 45.15,
+     "det": true,
+     "sn": 8.02,
+     "unique": false,
+     "flag": false
+    },
+    {
+     "x": 35.51,
+     "y": 25.48,
+     "det": false,
+     "sn": null,
+     "unique": false,
+     "flag": false
+    },
+    {
+     "x": 57.06,
+     "y": 60.4,
+     "det": true,
+     "sn": 7.55,
+     "unique": false,
+     "flag": false
+    },
+    {
+     "x": 83.33,
+     "y": 43.84,
+     "det": true,
+     "sn": 6.36,
+     "unique": false,
+     "flag": false
+    },
+    {
+     "x": 6.4,
+     "y": 20.44,
+     "det": false,
+     "sn": null,
+     "unique": false,
+     "flag": false
+    },
+    {
+     "x": 68.57,
+     "y": 73.92,
+     "det": true,
+     "sn": 7.37,
+     "unique": false,
+     "flag": false
+    }
+   ]
+  },
+  {
+   "sn": 10.0,
+   "flux_es": 141.0426025390625,
+   "n": 20,
+   "det": 19,
+   "unique": 16,
+   "flag": 16,
+   "rate": 0.0,
+   "items": [
+    {
+     "x": 20.48,
+     "y": 33.41,
+     "det": true,
+     "sn": 10.23,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 58.4,
+     "y": 72.69,
+     "det": true,
+     "sn": 11.1,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 64.45,
+     "y": 24.83,
+     "det": true,
+     "sn": 10.2,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 73.34,
+     "y": 58.81,
+     "det": true,
+     "sn": 11.98,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 10.28,
+     "y": 41.94,
+     "det": true,
+     "sn": 12.78,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 100.67,
+     "y": 38.09,
+     "det": true,
+     "sn": 12.56,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 78.73,
+     "y": 68.5,
+     "det": true,
+     "sn": 9.39,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 46.52,
+     "y": 27.54,
+     "det": true,
+     "sn": 8.37,
+     "unique": false,
+     "flag": false
+    },
+    {
+     "x": 17.44,
+     "y": 49.05,
+     "det": true,
+     "sn": 10.77,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 76.62,
+     "y": 35.32,
+     "det": true,
+     "sn": 10.82,
+     "unique": false,
+     "flag": false
+    },
+    {
+     "x": 33.84,
+     "y": 57.89,
+     "det": true,
+     "sn": 12.93,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 17.85,
+     "y": 19.82,
+     "det": true,
+     "sn": 13.03,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 48.13,
+     "y": 72.28,
+     "det": true,
+     "sn": 12.98,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 28.6,
+     "y": 67.54,
+     "det": true,
+     "sn": 8.44,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 51.84,
+     "y": 45.15,
+     "det": true,
+     "sn": 13.17,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 35.51,
+     "y": 25.48,
+     "det": true,
+     "sn": 6.46,
+     "unique": false,
+     "flag": false
+    },
+    {
+     "x": 57.06,
+     "y": 60.4,
+     "det": true,
+     "sn": 12.11,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 83.33,
+     "y": 43.84,
+     "det": true,
+     "sn": 10.92,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 6.4,
+     "y": 20.44,
+     "det": false,
+     "sn": null,
+     "unique": false,
+     "flag": false
+    },
+    {
+     "x": 68.57,
+     "y": 73.92,
+     "det": true,
+     "sn": 11.77,
+     "unique": true,
+     "flag": true
+    }
+   ]
+  },
+  {
+   "sn": 20.0,
+   "flux_es": 282.0852966308594,
+   "n": 20,
+   "det": 20,
+   "unique": 19,
+   "flag": 19,
+   "rate": 0.0,
+   "items": [
+    {
+     "x": 20.48,
+     "y": 33.41,
+     "det": true,
+     "sn": 19.45,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 58.4,
+     "y": 72.69,
+     "det": true,
+     "sn": 21.51,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 64.45,
+     "y": 24.83,
+     "det": true,
+     "sn": 20.95,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 73.34,
+     "y": 58.81,
+     "det": true,
+     "sn": 23.57,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 10.28,
+     "y": 41.94,
+     "det": true,
+     "sn": 25.23,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 100.67,
+     "y": 38.09,
+     "det": true,
+     "sn": 24.51,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 78.73,
+     "y": 68.5,
+     "det": true,
+     "sn": 19.3,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 46.52,
+     "y": 27.54,
+     "det": true,
+     "sn": 16.83,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 17.44,
+     "y": 49.05,
+     "det": true,
+     "sn": 21.92,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 76.62,
+     "y": 35.32,
+     "det": true,
+     "sn": 21.25,
+     "unique": false,
+     "flag": false
+    },
+    {
+     "x": 33.84,
+     "y": 57.89,
+     "det": true,
+     "sn": 25.53,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 17.85,
+     "y": 19.82,
+     "det": true,
+     "sn": 25.46,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 48.13,
+     "y": 72.28,
+     "det": true,
+     "sn": 24.87,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 28.6,
+     "y": 67.54,
+     "det": true,
+     "sn": 17.54,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 51.84,
+     "y": 45.15,
+     "det": true,
+     "sn": 25.68,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 35.51,
+     "y": 25.48,
+     "det": true,
+     "sn": 13.13,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 57.06,
+     "y": 60.4,
+     "det": true,
+     "sn": 23.31,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 83.33,
+     "y": 43.84,
+     "det": true,
+     "sn": 22.11,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 6.4,
+     "y": 20.44,
+     "det": true,
+     "sn": 17.62,
+     "unique": true,
+     "flag": true
+    },
+    {
+     "x": 68.57,
+     "y": 73.92,
+     "det": true,
+     "sn": 22.48,
+     "unique": true,
+     "flag": true
+    }
+   ]
+  }
+ ]
+}

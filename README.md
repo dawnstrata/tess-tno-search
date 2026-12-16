@@ -72,7 +72,11 @@ We also test ideas that might beat brute force, and publish the results whether 
 - **Experiment B (done): linking sub-threshold detections across sectors doesn't add depth.** TESS residual
   noise at S/N 5–7 is non-Gaussian, so a third-sector confirmation needs S/N ≈ 10. That's worse than the
   scan's single-sector threshold of 7.
-- **Experiments A (near-stationary objects) and C (Galactic-plane gaps)** are next.
+- **Experiment A (done): comparing deep images between sectors to catch near-stationary objects only works for
+  T ≲ 15.** Star-model and resampling residuals in a static TESS image are ~100× the photon noise and don't
+  cancel between sectors, so nothing fainter than Pluto-class brightness can be found that way. By-product:
+  the scan loses 1.7 mag of depth at its slowest rates (0.15 px/d) compared with 0.5 px/d.
+- **Experiment C (Galactic-plane gaps)** is next.
 
 ## Caveats
 

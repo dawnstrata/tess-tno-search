@@ -24,7 +24,7 @@ then searched with time-reversed controls. Nothing raw is stored.
 | `n_frames`, `n_bins_3h`, `span_days` | frames streamed, 3-h bins kept, time span covered |
 | `slow_rate_*`, `fast_rate_*` | the sky-motion ranges searched, in px/day and arcsec/hr |
 | `reflex_px_day_50au` | parallactic (reflex) rate of a body at 50 au on this tile; it sets which distances each rate range reaches |
-| `dist_fast_au`, `dist_slow_au` | approximate distances reached by the fast and slow ranges (reflex motion only; an object's own orbital motion shifts this by tens of per cent). Near opposition the fast range reaches about 30–180 au and the slow range about 180–1200 au; far from opposition both reach much closer |
+| `dist_fast_au`, `dist_slow_au` | approximate distances reached by the fast and slow ranges (reflex motion only; an object's own orbital motion shifts this by tens of per cent). Near opposition the fast range reaches about 30–180 au and the slow range about 180–1200 au; far from opposition both reach much closer. These are reach in *rate*; depth falls at the slow end (an object at 0.15 px/d gives ~4.5× less S/N than at 0.5 px/d; see docs/EXPERIMENTS.md, experiment A), so for faint objects the slow range's real distance reach is smaller |
 | `fast_searched` | 1 if the fast range was searched on this tile |
 | `n_det_stored`, `n_det_pass` | detections kept (S/N ≳ 5.5, after merging) and those passing the per-segment consistency test |
 | `n_ctrl_stored`, `n_ctrl_pass` | the same for the time-reversed control search (the false-alarm baseline) |

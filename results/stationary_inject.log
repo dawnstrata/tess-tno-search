@@ -1,0 +1,4 @@
+gain 0.1407 deep-filter e-/s per injected e-/s; deep sigma 1.98405 e-/s
+{"sn": 6.0, "flux_es": 84.62560272216797, "n": 20, "det": 17, "unique": 2, "flag": 2, "rate": 0.0}
+{"sn": 10.0, "flux_es": 141.0426025390625, "n": 20, "det": 19, "unique": 16, "flag": 16, "rate": 0.0}
+{"sn": 20.0, "flux_es": 282.0852966308594, "n": 20, "det": 20, "unique": 19, "flag": 19, "rate": 0.0}
