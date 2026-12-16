@@ -33,6 +33,9 @@ then searched with time-reversed controls. Nothing raw is stored.
 
 `searched_tiles.reg` has the same footprints as a DS9 region file.
 
+24 Galactic-plane fields searched by experiment C on 2026-12-16 are not in these tables: they have their own, in the
+same format, in [`results/expC/catalog/`](../results/expC/catalog/). The daily scan skips them.
+
 **Reading a null.** A tile with no surviving candidate means there is no moving source above S/N 7 in the
 searched rate ranges that also passes the consistency test. Read it as "nothing brighter than roughly V ≈ 21"
 only with the caveats in the top-level README. Depth was measured once, in the pilot, and not tile by tile.

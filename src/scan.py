@@ -114,7 +114,11 @@ def plan():
         beta, b = pts[i, 1], gl[i]
         w_slow = np.exp(-beta ** 2 / (2 * 20.0 ** 2))
         w_fast = 0.5 * np.exp(-(abs(beta) - FAST_SEARCHED_BETA) / 15.0) if abs(beta) > FAST_SEARCHED_BETA else 0.0
-        depth = float(np.clip((abs(b) - 10) / 15, 0, 1))
+        # Galactic-plane depth factor. Until 2026-12-16 this was 0 for |b| < 10, rising to 1 at |b| = 25 (crowding
+        # assumed fatal). Experiment C (docs/EXPERIMENTS.md) measured, with the Gaia star model: trial-map scatter <= 16%
+        # higher at |b| < 10 (<= 0.16 mag shallower, i.e. up to ~25% fewer objects in reach) but 9x fewer false
+        # candidates, so 2.3x less search time per field including follow-up. Value per hour is at least equal: 1.
+        depth = 1.0
         # follow-up reach: a candidate can only be followed up cheaply if the field is observed again within
         # NB_DAYS (its orbit cloud is then ~0.05-0.15 deg); otherwise the next look is often ~2 yr later and the
         # cloud is degrees wide (2026-12-11: 15 of 20 plausible S3-S4 candidates uncheckable)

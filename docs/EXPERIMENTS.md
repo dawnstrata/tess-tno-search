@@ -63,6 +63,8 @@ the numbers needed to judge it and the code to rerun it.
   rule that plane fields are worthless (its "depth factor" of 0 for |b| < 10°) is wrong for the slow range and for
   |β| > 32°. Whether they hold more undiscovered objects can't be settled with 24 fields: the expected number of
   detectable objects in any 24 fields is well below one.
+- **Adopted (2026-12-16):** the scan's field ranking now gives plane fields full weight (`src/scan.py`, `plan()`),
+  and the 24 fields searched here are marked done in its ledger.
 - **Lesson for other searches:** with a Gaia forward model, crowding is not the reason to skip the Galactic plane in
   TESS. The real limit there is follow-up geometry: the Sagittarius crossing has no closely spaced second sector.
 
